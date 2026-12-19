@@ -1,165 +1,185 @@
 #EXTM3U
 # Automatically generated playlist
-# Updated at: 2026-12-18 01:43:56 UTC
-# Total channels: 80
+# Updated at: 2026-12-19 00:23:44 UTC
+# Total channels: 90
 
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1163.png" group-title="Nacionales",A24
-https://nautatv.kozow.com/magma/live/1163.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1063.png" group-title="Nacionales",ATV | Peru
-https://nautatv.kozow.com/magma/live/1063.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/58.png" group-title="HD",AXN HD
-https://nautatv.kozow.com/magma/live/58.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1087.png" group-title="Nacionales",Aguacate TV | Venezuela
-https://nautatv.kozow.com/magma/live/1087.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/35.png" group-title="Nacionales",America TV | Peru
-https://nautatv.kozow.com/magma/live/35.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1068.png" group-title="Nacionales",America | Argentina
-https://nautatv.kozow.com/magma/live/1068.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/42.png" group-title="HD",Animal Planet HD
-https://nautatv.kozow.com/magma/live/42.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1162.png" group-title="Nacionales",C5N
-https://nautatv.kozow.com/magma/live/1162.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1076.png" group-title="Nacionales",Canal 10 | Nicaragua
-https://nautatv.kozow.com/magma/live/1076.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1083.png" group-title="Nacionales",Canal 12 | El Salvador
-https://nautatv.kozow.com/magma/live/1083.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1078.png" group-title="Nacionales",Canal 2 | El Salvador
-https://nautatv.kozow.com/magma/live/1078.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1075.png" group-title="Nacionales",Canal 2 | Nicaragua
-https://nautatv.kozow.com/magma/live/1075.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1080.png" group-title="Nacionales",Canal 3 | El Salvador
-https://nautatv.kozow.com/magma/live/1080.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1081.png" group-title="Nacionales",Canal 4 | El Salvador
-https://nautatv.kozow.com/magma/live/1081.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/109.png" group-title="Nacionales",Canal 5 Honduras
-https://nautatv.kozow.com/magma/live/109.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1082.png" group-title="Nacionales",Canal 6 | El Salvador
-https://nautatv.kozow.com/magma/live/1082.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1014.png" group-title="Nacionales",Canal Uno (1) | Colombia
-https://nautatv.kozow.com/magma/live/1014.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/118.png" group-title="Mas vistos",Canal de las Estrellas HD
-https://nautatv.kozow.com/magma/live/118.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/126.png" group-title="Mas vistos",Caracol | Colombia
-https://nautatv.kozow.com/magma/live/126.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/155.png" group-title="Nacionales",Chilevision (CHV) | Chile
-https://nautatv.kozow.com/magma/live/155.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1099.png" group-title="Mas vistos",Cine 2024
-https://nautatv.kozow.com/magma/live/1099.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1159.png" group-title="Mas vistos",Cine 2025
-https://nautatv.kozow.com/magma/live/1159.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1180.png" group-title="Mas vistos",Cine 2026
-https://nautatv.kozow.com/magma/live/1180.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/176.png" group-title="Mas vistos",Cine Marvel
-https://nautatv.kozow.com/magma/live/176.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/177.png" group-title="Mas vistos",Cine Marvel HD
-https://nautatv.kozow.com/magma/live/177.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/251.png" group-title="HD",Discovery Channel HD
-https://nautatv.kozow.com/magma/live/251.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/258.png" group-title="HD",Discovery H&H HD
-https://nautatv.kozow.com/magma/live/258.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/275.png" group-title="HD",Discovery Turbo HD
-https://nautatv.kozow.com/magma/live/275.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/293.png" group-title="Mas vistos",Distrito Comedia
-https://nautatv.kozow.com/magma/live/293.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/307.png" group-title="Mas vistos",Dragon Ball Z 24/7
-https://nautatv.kozow.com/magma/live/307.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/338.png" group-title="Nacionales",Ecuavisa | Ecuador
-https://nautatv.kozow.com/magma/live/338.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/342.png" group-title="Nacionales",El Canal Del Futbol
-https://nautatv.kozow.com/magma/live/342.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/344.png" group-title="Mas vistos",El Chavo del 8 24/7
-https://nautatv.kozow.com/magma/live/344.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/353.png" group-title="Nacionales",El Nueve (9) | Argentina
-https://nautatv.kozow.com/magma/live/353.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/362.png" group-title="Nacionales",El Trece (13) Argentina
-https://nautatv.kozow.com/magma/live/362.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/360.png" group-title="Nacionales",El Trece (13) Chile
-https://nautatv.kozow.com/magma/live/360.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1173.png" group-title="Mas vistos",El chavo del 8 HD
-https://nautatv.kozow.com/magma/live/1173.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/477.png" group-title="HD",FX HD
-https://nautatv.kozow.com/magma/live/477.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/483.png" group-title="Nacionales",Gamavision
-https://nautatv.kozow.com/magma/live/483.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1103.png" group-title="Nacionales",Globo | Brasil
-https://nautatv.kozow.com/magma/live/1103.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1089.png" group-title="Nacionales",Guatevision
-https://nautatv.kozow.com/magma/live/1089.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/520.png" group-title="HD",HBO 2 HD
-https://nautatv.kozow.com/magma/live/520.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/527.png" group-title="HD",HBO HD
-https://nautatv.kozow.com/magma/live/527.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/547.png" group-title="Nacionales",HCH
-https://nautatv.kozow.com/magma/live/547.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/560.png" group-title="HD",History Channel HD
-https://nautatv.kozow.com/magma/live/560.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/581.png" group-title="HD",Investigation Discovery HD
-https://nautatv.kozow.com/magma/live/581.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/765.png" group-title="Nacionales",Latina | Peru
-https://nautatv.kozow.com/magma/live/765.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/609.png" group-title="Nacionales",Latina | Uruguay
-https://nautatv.kozow.com/magma/live/609.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/375.png" group-title="Eventos",Lecce vs Atalanta
-https://nautatv.kozow.com/magma/live/375.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/635.png" group-title="Mas vistos",Los Simpson 24/7
-https://nautatv.kozow.com/magma/live/635.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/652.png" group-title="Nacionales",Mega
-https://nautatv.kozow.com/magma/live/652.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/651.png" group-title="Nacionales",Mega | Chile
-https://nautatv.kozow.com/magma/live/651.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/706.png" group-title="HD",Nat Geo HD
-https://nautatv.kozow.com/magma/live/706.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1064.png" group-title="Nacionales",Panamericana | Peru
-https://nautatv.kozow.com/magma/live/1064.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/757.png" group-title="HD",Pasiones HD
-https://nautatv.kozow.com/magma/live/757.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1146.png" group-title="Nacionales",RCN HD | Colombia
-https://nautatv.kozow.com/magma/live/1146.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/788.png" group-title="Nacionales",RCN Novelas
-https://nautatv.kozow.com/magma/live/788.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/785.png" group-title="Nacionales",RCN | Colombia
-https://nautatv.kozow.com/magma/live/785.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1158.png" group-title="Nacionales",RPC Panama
-https://nautatv.kozow.com/magma/live/1158.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1090.png" group-title="Nacionales",RTS | Ecuador
-https://nautatv.kozow.com/magma/live/1090.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1088.png" group-title="Nacionales",Reforma TV | Venezuela
-https://nautatv.kozow.com/magma/live/1088.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/848.png" group-title="HD",Studio Universal HD
-https://nautatv.kozow.com/magma/live/848.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1164.png" group-title="Nacionales",TN
-https://nautatv.kozow.com/magma/live/1164.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/926.png" group-title="HD",TNT HD
-https://nautatv.kozow.com/magma/live/926.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/958.png" group-title="Nacionales",TV Chile
-https://nautatv.kozow.com/magma/live/958.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1171.png" group-title="Nacionales",TV Publica | Arg
-https://nautatv.kozow.com/magma/live/1171.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/866.png" group-title="Nacionales",Tele
-https://nautatv.kozow.com/magma/live/866.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/867.png" group-title="Nacionales",TeleAmazonas | Ecuador
-https://nautatv.kozow.com/magma/live/867.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1066.png" group-title="Nacionales",Telecaribe | Colombia
-https://nautatv.kozow.com/magma/live/1066.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1172.png" group-title="Mas vistos",Telefe HD
-https://nautatv.kozow.com/magma/live/1172.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/874.png" group-title="Mas vistos",Telefe | Argentina
-https://nautatv.kozow.com/magma/live/874.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1073.png" group-title="Nacionales",Teletica (Canal 7) | Costa Rica
-https://nautatv.kozow.com/magma/live/1073.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1067.png" group-title="Nacionales",Televisiete (Canal 7) | Guatemala
-https://nautatv.kozow.com/magma/live/1067.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1077.png" group-title="Nacionales",TigoSports | Costa Rica
-https://nautatv.kozow.com/magma/live/1077.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/915.png" group-title="HD",Tlnovelas HD
-https://nautatv.kozow.com/magma/live/915.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/943.png" group-title="Nacionales",Trece
-https://nautatv.kozow.com/magma/live/943.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/973.png" group-title="Mas vistos",Two And a Half Men 24/7
-https://nautatv.kozow.com/magma/live/973.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/998.png" group-title="HD",Universal HD
-https://nautatv.kozow.com/magma/live/998.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1028.png" group-title="Nacionales",VTV | Uruaguay
-https://nautatv.kozow.com/magma/live/1028.m3u8
-#EXTINF:-1 tvg-logo="https://nautatv.kozow.com/logo/1030.png" group-title="Nacionales",Wapa PR
-https://nautatv.kozow.com/magma/live/1030.m3u8
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a35d4370-089a-4a55-a1b0-80c12e0772fa?v=aYmGV-o-fM" group-title="24/7",Alf 24/7
+https://nuvia.jns.lol/stremio/play/a35d4370-089a-4a55-a1b0-80c12e0772fa/index.m3u8?ticket=sh_nROtPBooL9wEgpBMEmY78zQs-cXKEHHozWRAgEZwqDkuyVBBh9CE6pvhmdewHZUSDKonAb9rvIBIzzZg6Lgjf6k9MBAq6ZIVin7n3fUVqTtmSm9XzFcrb0aARSwVfzq_ZnQwSISAD_pDT7f_oLSE2441w_ZvFh-DJvP-do3gZHsSqf8X1D5as8hb5WtNsMDY4T-7Ch3RHLY75JRXH5LYBG1yZ2F3E22mYaF4bPYP7w3QETpKncNKinAAbiu-LBXikFYoz1tq8U7UeChQoc0zKsaEVxE41R31FM0eyr34rNVKQhXQsr6KIDVIHagnrAAiGWydD5b9rEZukcFNWMxoZNvfN169XU64
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a613296d-f21f-4ab7-9986-7a967ceff946?v=lZM22EfJ9I" group-title="24/7",Animaniacs 24/7
+https://nuvia.jns.lol/stremio/play/a613296d-f21f-4ab7-9986-7a967ceff946/index.m3u8?ticket=2WSubcn3BGItRSfYNfEVMyeazR_oHedbvlpuDQK1FQpxf1g-YGRPjAUsiRqJe1YNLAruchcNOLE5Wj7eb0YS0SwS-06daVZEulehfgUzVn7fvTcmuO0f-Gq1bKTrv3U63CbNwEBOvG-Bm4eDACQMW0oCYGV8V9XgjIlDquLJwxKglb1cNXaS4EY5lU-uKjuWJKt54OgLzQ5VqZw4x_fXY-fbZvHhQXnq_e-SZ0dsKxQwt178n3Q5uv18myLyHAF-Zs_Yvw4HUVoJeiD_06kFbWG-5WiiheEa4TiKwlvrOq4V0jVMuN5QmSHGvB0TbwEbEN1p5ANZCUqR1SSIofBXUwCe5E6A_tGNUn_fGNfo-9dg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/866ed243-f82e-4028-adb5-d1e2caec48b4?v=fWu7OVXTTW" group-title="24/7",Bayblade 24/7
+https://nuvia.jns.lol/stremio/play/866ed243-f82e-4028-adb5-d1e2caec48b4/index.m3u8?ticket=trWBjo3PiTwnmfZKgJkEfzuRkabHHb3SUSSrfN1oQ0A-945NRd_dmlkP_SrX5_B9xks-3afU6P2MXL5iywjFpGoBJ-a3mGOxyWU6Oh7GwEdD2ja6nqEDtUrFmRa0jJEtjJYr6HOXLS4jDyhGQX5RfkPOP_Ywiif9T4rPVSDEfAQWnrtAxWGCUcswx_-mA8qTPIik_EJmCoRVhiIl2m6fxO_19-HqzQkFnvFwoTYCxFEMe4BaYe1gsg9gEVtlbZRF2ao9oDd2vXYD2QQqQhsHurWV4k-T5bwCq7rPvPUTAvLwkYk2BcMMeRHx6S3SNeBe6iR7omaKIWJmy3v1O2iK81MLsAUVmVauWjUwSDZ--A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/516a51d8-4fe7-4070-b7b9-49603af21e23?v=dKExIGR90W" group-title="24/7",Bob Esponja 24/7
+https://nuvia.jns.lol/stremio/play/516a51d8-4fe7-4070-b7b9-49603af21e23/index.m3u8?ticket=DxuWQEtvJDCf06EDyeoUtbxTKmwzVeo8lm611g-FRM-vcdvwFlf21IIVtTrNIFc4worvNMERWhMn6O9Cm5zDVr-WiTmGvxx79ug1mIjVu3n_ioQiadhaY6nPF4Op8OlClojZPbhv-2p_dqNGJ9R2oMf0R3FSVn6WV5aOA_CEmimZyOwW3OXTPeakwI97DQumA257gFSYZpcco64Sm4cwYg4JXM9BaB62gaJlubkWkTe1npFvTyMTDqtIuosUZWEb5iJUzXQSlFKoqHugl8YSpzB7t9xdSm--NywJNJx9EewJc2EqvvIWv7pd8_L53Vv2rf_XVPlaVJa8byZewj_BwusBnF5iEtcqtBSpamhT1T_3
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/7ce1ac9d-c5c8-4b3d-854a-071a7ac5df58?v=5ilIBjCgu_" group-title="24/7",Caballeros del Zodiaco 24/7
+https://nuvia.jns.lol/stremio/play/7ce1ac9d-c5c8-4b3d-854a-071a7ac5df58/index.m3u8?ticket=s1uxPOIgTZ-NfPQ2XDKhktlrHOUuWF_bWDDNnURqekwFnmDzspCUIOcXEiPDSJl6Wfv_Llgq8eSeiBKXkGS4_MDontzvFiWvc34dffD4ljbhn0c-4HgqatqeLjf0wR_rnl91aeh5c9da5Ffce9Qzad3ebJtsg5_L2eIVJ29BO9h3VOC-EJK-zaMQiqzhAO3DgMhgFZ_isZ5WBbBbm20rMem-fqSx4k0lV8q_3c20e7iQzIokDYFqrcP5Ns2bDsKpqZGPzxsjaKnYjDcxe2Bl7R5TSJtiN0rEd49yUdtj-hjH_pQFmLu45msIh0iAHknRTI7gIptFGEJn-keurMLGSsb03eignVj4ABVkeR9URnW6-vyVzYxEOTmSKw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/c45f5c44-a500-4ba4-987a-89d61d02f2cc?v=fWu7OVXTTW" group-title="24/7",Calabozos y Dragones 24/7
+https://nuvia.jns.lol/stremio/play/c45f5c44-a500-4ba4-987a-89d61d02f2cc/index.m3u8?ticket=-7yvUR4R8fVMFn-OTVH7Ys51XdLhT81yNubuiJKynxZ26njIXekdxt4cfsc6g9OfkAFcWaGTLXpP5YQ3jjuoHL5ikblX2biDsXuhN6Hf9u2k5yFuMPmiQXEDOI7huPJUxCYwT0DnVJ5riwJxE6rAuy0LDxZYKv7oK_pWlLHIoomNAxlGztiM6F7q28W8kW-gO-2rhTD1Sx5W7S_XdH_gtVLHSguSxy7klXk0DbLMyPNoCag88ZIw-xP8dI-JtwpZ6uZ1cMiObhilPA1WTu9j20VUEe_XYDuWJkwSFd9J-H_wUy880jR1Jnw57lS6Kmf9r88btA9miDEXwy321bfPXrdtt46OKtWU2B3RaXN6rw8FTx6bwVmPFVM
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/4e57a898-bdfa-489d-954b-e8d2f681bd19?v=7jt1Jl0HGx" group-title="24/7",Cantinflas 24/7
+https://nuvia.jns.lol/stremio/play/4e57a898-bdfa-489d-954b-e8d2f681bd19/index.m3u8?ticket=2cpGrlbtkfzjyI8ghDKGuoC4LY3LjpAj1Z_0gUm8BiYoNzrwKLQC1vHRcwJonyv6hXXYdDQaMPGGoj5p5kXGoTskTTDthg_u2skgc1bEb4pa7W6M80Jqt05QKgMEB3mXm5XGAkDUc5Mw15AZHsjUpcbrbmTmpZ9igxjba6Q0mWacIfBw8jwS460n7MeaDn1Zpnq2xrGEs87QiJZcpNp-ycT7MNADeA5UokhDmKgmk8tMDieMwEkT8-nAwm-5Wv5P7eUM9ZDnArfGYj2ubL3noD2Uyf_NTLInVcCcLSL7aNSDYR0FKHBG9mxoOuG7hKFMNmMA6U69Ao8W45fl7j2MahEzjIgTLFdZXi1wMkzGaGdP
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/bb1732bb-e2d0-4da1-b305-748423b6bb4b?v=4r90nIok4e" group-title="Animación",Cartoon Network
+https://nuvia.jns.lol/stremio/play/8207677e-0cd1-4458-ae89-53b110566568/index.m3u8?ticket=4762yUTvUZ2rmad7PN9JlOUFo69rrohgOF1Iom43QFZDhjaSTRJAMKIbUlOkGWFQIya8E1Qa8I4F655gbwVu6pqyYnf8GAGxDj5XEFis69h8hQ8OmxN6E6n8KuhltGviHzu4JXUYvcESBR4jDc2bBa6fdQStOXhOZ_bXC8Lk6Sdryn7K46J6fMxvJirjSWThPTA38vySggDQHMEmNXEw_rohIlYs5t3pcyflAVD6heG9eOt7m-yzEpQJUFhQsijVVQ9-i46SwePvM4PRdufcvfiCXcWxTPhdUQCTLH5E8N2DWiQdc675521-OjKNVuLswH-x3mmF726VWKtT1DFuFZRE58rd6-o_Lu44ik2S8gwPsnrPV8rsEnuZT-mQGzRWBWf5ZSZ-4B9oFrllURRUA8KAsZRaBII
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/bb66fd44-5a52-49f7-8ec2-120e14427c1a?v=XjI_2gAe0M" group-title="Animación",Cartoonito
+https://nuvia.jns.lol/stremio/play/bb66fd44-5a52-49f7-8ec2-120e14427c1a/index.m3u8?ticket=egrLJAHZ6Grm2MfwSPfBxhLwCPSdYLN7M9tNMkRjMzwoJSXKhEuc79RmRa6wT1iGMpHvQDIz24wy80rFH8sj65Fk7ISwEDuZOHvrfClMUWpPl_0wyoIqrOj5vNHzWX3n6zMw9hCJ_c5lii2pIQFwxTRx3UV5kzfDV0IhgxZThuLgvZ0nyJxQa_nUxT68u65tkn2LPV-KvrueWQcSTrRh82APci5-4Y-HKFVh1ng3O1Gu6A_5PlqfbChjbNJx5XG83MckWh8-W88wb3J56-V6M8ocbDD9lFMSqBkshS-Gl9M6gDyM1tBpVkoL5348F3KGp1t5VjL4QgosHnY1-01bOdU60P0yU3MSNpWPHouu
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a97a7253-fde6-4403-8261-fa4a3abc20ce?v=oqqo-UNdz5" group-title="24/7",Caso Cerrado 24/7
+https://nuvia.jns.lol/stremio/play/a97a7253-fde6-4403-8261-fa4a3abc20ce/index.m3u8?ticket=2F5jxVEOlBsC8bcrel7QGEMPCRby49f84Q4Fb025uN6i_mROPF2edmNjOeoAoxj3ZG09pXpXkTWYNmmmkVOTY8NkzEfxmVPZC_AIQ9otvNywj0_xme29gqdwj0JuV2G3IenfBPtX2ffD3UZmcf-ZaHbA9Kv-Yb2dgrPNfKJQB3NNK23jfh3MJx_mAlfKX-Qc50ugSFz0dpesCg99u2322TfnZY6yx9hlj0AtzY8CUK-Uc2wSV1hdgCnDPRcFNXrnZAcdvYF6sro4bNFux_H4fzFHjS3-jDFdZLC2fCmvfWTNiJlcuP1YwW0Nn1_CZAvl6Ok8VhlcBFi0qqOB3aOjC4aTuIinW2Tjq9LL9M_H-Zoq2A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/43bd9640-f6f3-4203-ab31-627ab9fc3aa4?v=qA7a45BUu5" group-title="24/7",Celebrity Deathmatch (EN) 24/7
+https://nuvia.jns.lol/stremio/play/43bd9640-f6f3-4203-ab31-627ab9fc3aa4/index.m3u8?ticket=wMeqBYumLgQcIEoAvwY0nFYktseZ8q55pnUZBttZekkjDayygi3xbJFxa2ElaRHpgCmAJqvJ8ECNhbTDZvXfmvfrdot0RPJpjacxMvYEjNzsrWR0RXFSVjAyNeIlwwZqZ88XVmDe3GmsCeCs41TijsV71OXdrw12VthNfoAn-h85RbSNKq1llD-peKSiS_4qTiihu3goX13fZFz0um6gavSpL2ldL0uaLTU2RIVG9PNDD11XwI3iFubSTNvnILTR4aQRaPmQTp1-WUf73WzG8qCYUrK3qjxJwC_T_Sxd3eQb3_uEZyMMQEwxAmn42rLMt6DrQQ-k8F-Pk7fEk24SLEJa-NUfHub7sTOHiRXrc42PNfVwM7fv5mJe1uM
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/b1165eb4-1f6a-4bc0-af6e-072c84a3f98e?v=ESULm3-yuD" group-title="24/7",Chapulin Colorado 24/7
+https://nuvia.jns.lol/stremio/play/b1165eb4-1f6a-4bc0-af6e-072c84a3f98e/index.m3u8?ticket=QNeOlXDJtfAL00AYf7VXbyHKAD4IK5krNDo8UGUaOqfCilodwljKto_WwTW7hpiuqiH9jrRWEhh_DsnmH6lHsc0wtODlnX1_zfpwALJssLAP9GgxIF1WwYYb0U6sNAn_DGPXqdOyTBCsEnjKemc5KzNOx-E-qSORfXXAzMFjfy_G7UhTFxoEnTYY-0S9-wrK3sjyphds5ye2_t-LHAOgOgk0FLuCCyTkvNtXCyI75INFhrXxk2FJr5OR1UMiGPGS4sEyYHr2j-XqSFftqjt9zXHMn6CcXaWie262zcjAkMN5kifYTK-bomrm8j1dcF5XL-R-q2YbknWEdGvnMyGPvXdG_AzM4nEIu5mzReF9xsSGwu80K-Z9
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/2b9e9c60-b5b6-4206-aec9-3844764e7df8?v=WN_M7ykF1b" group-title="24/7",Chespirito 24/7
+https://nuvia.jns.lol/stremio/play/2b9e9c60-b5b6-4206-aec9-3844764e7df8/index.m3u8?ticket=z-Vaai7KuJ4Am_hpOH7cDtTNGOPS-LdsAb8Td4eECtD38VzsAFOTUw8RRf1rpdplB-riOSn2yJ0XkIQx0pg5Z0r97OzewnngKsRgYeMfc4o5ipEflzKtU36-rmzI0ae9B0yLmRoiK6AtW2H5Z3-acOFwLc-zqhanWQIS29Ddcua37m2K83hvBBlBkcfml2aOQn37geL09pOKSDxOvEIUzM28_Wo-5FH1Pu-rMDKJrNbS8pWSFiusPVfEntUN2NgNoXUekz2lCaflTNYGfl0msRhNBZ3-EUfpuADU5XbEVjpoy7Km_tVHqIxfE8dJKQj-iGMWxkpRRHTgW_NnN3nsttV3zIXCBSoZFjdGdI9qG6SY
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/db727ef7-ef5b-4afe-9c09-a88a525e02d0?v=jGBD93LFbz" group-title="Animación",Comedy Central South Park
+https://nuvia.jns.lol/stremio/play/db727ef7-ef5b-4afe-9c09-a88a525e02d0/index.m3u8?ticket=LP6mtF853cFdvJzIYVOxNDFtwml-aSRZPANW12tB-HAHtGYNe-MqW0eGp2_SvaB5OxD4qQicSqC5_OTo6CPRyt9gLp2_4DoKBurv6aAXykXY-5z3tswSwjWrqCW_g39ARjNXd1HcsMHGi_azXWWfZS6TuBKk9sscEkNz-h85reUV_NsiQfpZdLlk5yXn8wnznlmL-AM_S4UQ6q7ZIelJyDSTsL7cRIMikWZ2Wth8sXt0c2b5PRWf6dI8L-H4BZjNboHzWjxTIIB9PcTFqa6BJ1n-00eUIQIzIQ1d3kzYsStyHLlFf76DwP9E0JWsDdPyNAkRG5zpK5TWCYbCTbrxQc4MYuU5kH5Rdkp7yCtmAlbhxzWfZeoQuugrrkFt2I14glueWS3SOFypS733YWbsggu1KMztBkEqjq4zDPsMQA
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/60b6027c-66a9-45ca-a0d9-1c7b3266addc?v=n4zfXk9UI7" group-title="24/7",Coraje el Perro Cobarde 24/7
+https://nuvia.jns.lol/stremio/play/60b6027c-66a9-45ca-a0d9-1c7b3266addc/index.m3u8?ticket=Al_hSO7x9dSTDp87e3KFNUbt7lFcsmtjPlrHaphaCld_s5MDP531gWk3SEN7ZMuFOYzO7Yg91RRj5kXuuEmsPfiL_Rj0Vx5EglHprzYhPiEIYlK7Es_ycKAx1fUc9wrKv_0z6iPFy6i3pAovz6FRFkacrMpoZnTWFwnxHV2EVsLuospGedH_8S1XHGlOCTWd4CWZ2dGN3PCJJOCMQIqcbQtVhPt6BKiFZdifwXYD79f4SZc4vEgokL78HGksAkOan65BWoXqMivWUYA1H_NrTYZ2U_gLoBMlJ1mfc4D0jKCJZse3MTRnahI9NIBIKDUTFHwYtsNP5lEjtaBM3-3IMMy2r4lZUffsPwKZy1lFMWAjqtlaGtX9uglOeQ
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/dc4583f7-c503-4329-9d13-869c080b7154?v=l1bYnEk37Q" group-title="Anime & Gaming",Death Note
+https://nuvia.jns.lol/stremio/play/dc4583f7-c503-4329-9d13-869c080b7154/index.m3u8?ticket=T4kAwcuANyrO05zTIQ_oBimq-Dl7mPii5Uw6Im1yDafFhwnbWlr9L3A-WotnIuhDfkI7YXaWS_gcntcIZpDG6wKg73bMbGwec93fUzkk0e6KWpDe41q55eVMDTXpwK4IzjSVqaeB10Proh-0_osoZl6qWA4NFOhVROaC9opgb3KLFy32ogYYTD3lvIJGAPlknfl3AnvbYjXgzK72I2fojpAEidXd14Au0U2JyW73RI2bA0qQaXZ5YctBzxlMLRbaHrGRSIe4VrQNu34qdhkU6WofA4JbIN28jqhPey6JnKArvxxpzPH0yepmBa0y9Ybn4dYD7qn4fGxtJUPO99sMM2AqkDX6jQv_x05OKDk
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/89eb3a43-b176-4ba7-a26c-60f2395d09dd?v=IYrZFxHt0-" group-title="24/7",Dinosaurios 24/7
+https://nuvia.jns.lol/stremio/play/89eb3a43-b176-4ba7-a26c-60f2395d09dd/index.m3u8?ticket=_OGjXxWnP7qa0ZGEe48lCb3DS8qfDwCn-7jzBSBA2F0oF3O7YAu52HRyDZsTuae9OcAdqn_KXr6Ikl3qTv1FSFUCF02wSWyXv1OIAsW2q7vOVjhxSvOLndXcfOZr2E4D2m3sZWID8V0Bksg6hn9ZxK1P1apzJxQ0ky5rcV_W27DV4ey-79QWrqyeWvzAWfC8TByjxaDUouIpD4f70fjUi6lRhIArUO87sFxDGgmPZEpEqsQT--zSn40kFswCOtpA7noWWMdFP3S69Mky6tsaO0o6yuzS5ZKNaqaPz8vvCGdTiQ_dSNdFlA0hbVqGqOac-Rkc_r3MnAHur8CeAb58yZParfFIIOmSSqcKlCy609cx5g
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/bc728e81-a1ba-42a9-b6b1-0f7e0690fcb9?v=45VllcG1-A" group-title="24/7",Doraemon 24/7
+https://nuvia.jns.lol/stremio/play/bc728e81-a1ba-42a9-b6b1-0f7e0690fcb9/index.m3u8?ticket=TJ8eLN88m3Ha4eUqbZHfDeZae2_PgZqZXvC4fCulAJcSw2fhVYu3eshfSyM7vGztjMBLBYzL-hiaFiKgdDjcX5FK_E_S0hjzuMyoHzrNZoBzeLfwGqq-SbQ3GcwlsqR5Hf0dcb002Y7LK5pEBBD-3aruW36wci9bNc0frjP7IJzSzEQgcV28gTUWD2RMpN0dVo6pTKuVy9iwIDwl_BWWLLrSKTZcoG4Ez6Rin_O9m1JqkP5kjBmJytWHB_to1KIvhsZL2yAih8wxMTUC7t6JLebz5D34qW9cLl2kRC6tI7jxwVvLjseAwFHxDR5KeX6Is9NoWEQeqvUIjO_4C6_NM8wkzHWt-W_yD5docvHd1A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/ab9286cf-c144-4e53-a484-ed900fd7fe2c?v=fWu7OVXTTW" group-title="24/7",Doug 24/7
+https://nuvia.jns.lol/stremio/play/ab9286cf-c144-4e53-a484-ed900fd7fe2c/index.m3u8?ticket=HyUMBQpsWkItt2usAdthRuZhnj2-tlOXVATSPCcDcki_e9bMFrLDYD_3D8zg-ko46AWYwmYsygMpj6vju4Lg3nCYfx6farD6ILc8qIFma27l934-ghGVObKwSKBaJSRnFfdZFTtMn-3_yq_Yd4M4bOSmNY046314hE2Ix8Vel7p597CNAIb2RV1ViD1-1B1LtQBtJDeADtZE5lm2hdWfjtz8KLu9_d5r0Ky0ja-pO3MZIEMXL1xNF1rQUjTtFXACoB-DF6WyCAzgCsz53wMiM9LtlKxjIm8EiUfEoOaHGNdWhkVKs2x-UyomqDk_gtnmz-zEJGFWPsvOamkHN9JZSSMIK2gboNI94UN7
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/3673264d-9c20-45e6-8fe3-a711032b99fe?v=1Xxz62RJdk" group-title="24/7",Dragon Ball 24/7
+https://nuvia.jns.lol/stremio/play/3673264d-9c20-45e6-8fe3-a711032b99fe/index.m3u8?ticket=YNQuA9UPL6mRVTzwWHnX9XR4Dz2S_anDdyHp4nsvmfkOGm_1NQ50XIzqIdKFFZKfBBbcP3LV5_Pgmpu8gDKN6yBNZNwtTLTiSVp4gg-NrrvADq72UB0qYVvkj9EYlC00OkAiAE9PgTOu2X5-qFBm5J9YtdB8FjFUxIDEjug8CCKrRiXu409duGf3DJ3TszLdef8Wm6HWrJsyBFg8RPPVXZ-7EFbhUDf5ROunmKidfllF6tBnmBe9C3mJDaFW6hwZiF9NEFvGnUX81UNgls7PssS9fvAibLl1uZLo7wAp3-GlQJDCnZyTL9MooyQu4RvZgXos-YzoDmuT3sA_jyKIhUWbl3pdT6echsMsMKS4cU-j
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/659c117a-22ac-49d9-84ae-9c318d5af548?v=b4LS_7BAqc" group-title="24/7",Dragon Ball GT 24/7
+https://nuvia.jns.lol/stremio/play/659c117a-22ac-49d9-84ae-9c318d5af548/index.m3u8?ticket=-OA6y7io7U-9Ma2wp0dCYHhZr8cWbN7qexRT8XHlabBaAIG8HAGHP2p-4GFQXw2Mp9RTmY3a0a_zhtd0LpdCgeFngcLP0r66EwQ9zBG1Fb53PQDU75ecMDzh0Q3wYQc2qZ2TxLgEhk_po362Xy63D3yJJBEFEgAIfBwcxw3_0d2RSECMsciXt5mU0XguqCpt5ZqhuKbbzlJSAXSKyFQTiCle0qXINZyuVpOIR8UDDeMdTgy9JbOfMOTuCArlSE2npMP3LBhAO_SNtdtXCtrHgYxYxM0HSqM2zXv9vB8py_B-5L0oUhwgJqvJ4iY48sRgPHMj0Dw1R8evpKynpLDQuP3jFIWVisNUTrI0CcQhAd1frN0
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/2f27511f-f9eb-4fdb-aced-78fc20fbd2ad?v=J5DIGQcqgj" group-title="24/7",Dragon Ball Super 24/7
+https://nuvia.jns.lol/stremio/play/2f27511f-f9eb-4fdb-aced-78fc20fbd2ad/index.m3u8?ticket=HLXIZahOm-1BC0hwblIYrJVWrzeet8eBIlAR9_v_bnIkK44Pr3oZEC8AUfx6LdDmD_m72DxwLhirV7oBK_LfvmhdaAZYUW567JDRX6B_NqOwiFKh8R5PEfX1QCuvseqLV7VCljvqbNrua6hJ2HqMvEHEq3FInBsbRbwhWbXYBLQpGao3n8zhqUFM4XffNRmIo8I33hAfgMW7Orr0XqdWUAWtPPhhw67iWtNdarlOXm180qFr7CnnFD9B5x3ZA7SAVPtRT4wNLbbB8SYeoJiRySIl0lbaKbYpa20-Z2GeZH6HXJeP7CA_kV4LF-E-5xLUOyOaVlKYcFg3bU7QRBtPbjzUVqhUeIZ0hMVJDfnKQdRS71Gph1s
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/f9722d78-2134-4c6e-960c-c36a2b7ba353?v=v2BtmRomEn" group-title="Animación",DreamWorks
+https://nuvia.jns.lol/ver/dreamworks
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/2241b872-3dae-498f-8b3a-c34817708c2e?v=fWu7OVXTTW" group-title="24/7",Duelo Xiaolin 24/7
+https://nuvia.jns.lol/stremio/play/2241b872-3dae-498f-8b3a-c34817708c2e/index.m3u8?ticket=QkvSdNrbh-oYrDeIcGe3VOm8kE4mR72oFz9kyzGXzPilftWo6gGF0jv2_Am87dAYkBT1zsHaMO-AsIEdcMDWfvm1JEzX4Pj_02KpLD67ppj7z1uQWi6WyDf8Fbpw-5Ejnfi2x2__Xsl_c74ZFYK9ztk9rK8JIRFP1afpw3gDEOg-gC9VJ4fULZ5JuA6OQJvXPIIRVWxa8ko6JRL2UyOYC0P2_Ryulc8AV2fQx4ne9SxJfhx6rOyUXrmC296RKwow0swbuGkNNxkSBphWXO4uOxAY-XASSjBepV5MNw7ld9pWjwuqvs6eUwzy_LkciRubr-QiKvaU9PGAtttqp52_wQp38mVUlcvjyPxvQKlbHCTJRBk
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/46ad1524-468a-4f7e-88ee-7ac2296dbc28?v=fWu7OVXTTW" group-title="24/7",Ed, Edd y Eddy 24/7
+https://nuvia.jns.lol/stremio/play/46ad1524-468a-4f7e-88ee-7ac2296dbc28/index.m3u8?ticket=MAIwwYd9lV994utjCm7I4fGy1jCruImeXIVRojszhRNLY_TKQxNdfMkElIX-9TvnCmCPjWNayeJFDWonKfUyhfSFznBVfaNkBn6uOSK_sE2OWGnoJA3HHYR0O7gAhclyoZGi5kkLu3VKEMV5YM9U7f8ogeBymdvIk4X6I3vUV8cn7ZNTpQGqmTqW4QwsoaqvWOOVmRC9bYZ5htkfkW7ie4eZ8r85ufVOblKVR_Ro6sNwhTcVQGLPNsY4wvujVJqhd7MWXNIMsFwbyzQ-R92KwLvCsCqtAFfYri15gZwZxjsf-dZZ8h9f18wgGmctMCYp3-oEf3JYXJQf3GEkOfasEKchjC7XWL7UWVRbT45UsvSf
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/f6922f39-6a26-418e-af26-36cd306d2d40?v=YkMUhtHYkm" group-title="24/7",El Coyote y el Correcaminos 24/7
+https://nuvia.jns.lol/stremio/play/f6922f39-6a26-418e-af26-36cd306d2d40/index.m3u8?ticket=T5BN7TJ0iPNI7-ew2Bc2HO7AHW-3HV7ilgwm0IGhQZVPU1dQOlfOqX3x2l-Wee4wTpKEbHgupB0zTXvvOoEgjswV6HD-GPHQdJY52Kiw4GAbruoxHbWZeXzDoH4cCMnMCZChNUod_gIuJxJdphflFQ47cpFXSnCfQozHTuKbXFmDUfrSK0MNyaLcoa_jY2G23-flelQnO1FW7uduQMtanTgMSjVSNmnjb3aiJxgkQL6mwWlQyCIUMyuiAbOF9D58RVSlvJBCjr0BjzS_6ENwKmyWQA_AIMaBGC_Zps4BkvaRKL83F18X2DlqhAh-DkQdqXIADrz3_52t09Z2r97QnZ_6MyJsHbay5F8RVWmtdfT9wa8rha1BvqqvCT4tFg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/9d30cb61-017e-4229-8149-87adf1546c09?v=GoOafn2mpJ" group-title="24/7",El Gallo Claudio 24/7
+https://nuvia.jns.lol/stremio/play/9d30cb61-017e-4229-8149-87adf1546c09/index.m3u8?ticket=43CDM5np0F2K6QJra_grL86it_n6hQJMbAQDuTTi3OfldwaXEKiy2ma3OFIqNtplnB54FjSUXGg73pR6D3CASCRIByacMYlj2v7cRprqf24lGwXU2biMYZ8YQ_zTL7Jm3lAXXpgWM_K9JIDxE2sjo1a6-bbMz3flprv6MRZQS8zcx2F0foRZLtXFHusA3qKli4GqM3_Xry5AM1g4nyBvoZuC_484uUwJqpXaP_waOtrgcO27GXmPWLxMuSolDwPG6wg9o7S3Y9OWqhbxNuJl5yyx0XvE5I5tfRyLtg-OSkHiCSYU958wD1aRLR4SGxeJEWA-fLeF5voYp0RSHYe8ERky1x4jQQg-yOpUZMe2iRCHy19vEQ
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/9a67cfa0-ca48-415e-a9db-1a35a53ee3c4?v=Jj4Sny_zq-" group-title="24/7",El Pajaro Loco 24/7
+https://nuvia.jns.lol/stremio/play/9a67cfa0-ca48-415e-a9db-1a35a53ee3c4/index.m3u8?ticket=vBLNAgbfxA3LnVPb5TZIBcDrYIx8Ws5uB4vRKMfgwZ6pXxopaSMqlDgPze7Yj2uK0FZHFXka5UtHW133BrGZMW-ViUSrpahF5_QM9oEarNrOcPaQ8QabrBt9ewxZzTOw8erm9VL4oYj4FpOIG5cGiPRO2bjALwcW3gEno0S4jZQltj9_04NouPJL4GJkHUss2KcAougrRSENVDQ63i5axN1ijPBqKZv0ZVahOeTkdbs134d9LW1vSNngo7N3FoWm9wDeuVGeSqR43yZfsNd-olQhjxREd4FNbudT3IfiVcIdKaSPm_hku9dyk1IeCu98KC4Tpf03ipyE73k5t-2xE3VA8t03rp5fgTtT0rfJnnMxE3Q
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/2d54c01e-b421-43c4-a910-0da94b27f5bb?v=fWu7OVXTTW" group-title="24/7",El Pato Darkwing 24/7
+https://nuvia.jns.lol/stremio/play/2d54c01e-b421-43c4-a910-0da94b27f5bb/index.m3u8?ticket=tNTXoLd_kojZ-lCVX1Om7o0AbCRjUAeQ22UBkk2TpGKhrdtz5wLS5Q44F9kGds8V8w-AddiENRxPlweThkcKMBFJHHcTOpVMsJwZUHLdsK3SqwkEDzNuTbWr4BNmoeA-OZRU4a3xXjRrqDb_tXAmfQeOVQ9ICSXKbDm4v5mXXEsAhL3seK1snYyBQ3nN9wcyCm7cR5xy5jd4ZYCVZC_l3D5XX4SNGHsdUUm2NgtDMbtlnOZurRcAaiG3Qt_f9h6SlU7_5J1vXav-uPNWzqtDmF2H6H2aQj8U71nvLmrkeE8YOOZ7UHTZ7OXliTALQYC_TCcfy48VNK3Es0V-3sRAHSD7uixl1M5VbUY9lQFOtk1EqZ-e6Q
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/3e7db3b9-74d2-4269-be10-79ed5f109517?v=o4zfAsBYMQ" group-title="24/7",El Principe del Rap 24/7
+https://nuvia.jns.lol/stremio/play/3e7db3b9-74d2-4269-be10-79ed5f109517/index.m3u8?ticket=3iddfrnYVxM9BhGVuPITlKYcVyHDtfZVRbLAhZ0BLcgJ6cqAX5lU3oHkt-cxk9YfenUj-YJekWqAJVjBkA-8Eq3gaZRMlTEA0ayi2cz0afVrbhmHrLRkn5qXIUIBYFzlUnGBIxSidVmAfEvA_WL0smX8sAgZmfgkf5Q0iAx3qGck9qO9XOqq0y9oTnKsyJyAHzpHFvbv1xGIPI8_Mbv8OtUwAELms7EGigimKcKh9txPmiNZcCf9R95JpirqLPlphvxrzL0R3WipG3Xy_wHyg_lPWxblT5FouWsemSoWyqIgY1FLLtqv6BGoI_upBlzUvWp3LRAgELPE-g6Yo6b_KDr8OJf3jrCGWDeS_-7Mxe7PMnK6XCDz
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/e87aae81-0fa1-499b-a877-c02a53d7143e?v=fWu7OVXTTW" group-title="24/7",Elementary 24/7
+https://nuvia.jns.lol/stremio/play/e87aae81-0fa1-499b-a877-c02a53d7143e/index.m3u8?ticket=zvd6FRtvprd46bNSxGYxAtHOo17CwOpTrkFZdQ-CFVRWwMRQKYIqAVAw32OPC3IVEqEWszkwaEGL9dAd-wlZJpRi8IpGekFIFLjTTY0Cq3PeqlnsQUVgJZLP5rn9tjK2aLk03cccZrTJax_tBpO7rfLFbyhFPEkSGynkybEWjmsqBWkJ43OXwuFFqUtSwt283yTIgBjvIdlVmvseOMkcu3xkw_8Q4eqevXX8HLikVn8NQsEqXr6xbQ1PkaoFtypVDPOZSBmJiWFaLwBaXqK8VvDLeaWltN47QpurRBU6d9FW1qg5n0OuTczgzv5CD6_eQNc_LXuqWt9RD2utoq9QuKjb8oQuKmHA_t4j4owFuAUJ
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/2d67af18-2c61-47eb-bb55-83430df0d63d?v=fWu7OVXTTW" group-title="24/7",Friends 24/7
+https://nuvia.jns.lol/stremio/play/2d67af18-2c61-47eb-bb55-83430df0d63d/index.m3u8?ticket=XujYVKURsskzyFS5IpCXtzh4NyAKiXtynjbgSp2irBFfTbtiqSThwRodpg1rG-JFhMl4M7OoE-n9AsYeLMjxBoItSHrtWrrLe6SyY0hsG8VBawPQPwXJeTXRUIrBXHrDBrbWNLtTpYRvlE0mrRxT0W47RPMuRcHFHsfxsx1vi4wgn9LOBdqldvaVpBUqZXgZTHcCWGQXyOtsAwRWhtlTL4qh4i6it1ywxMpbTv8C6UhLNRCgsqgdit1ZTt5gds7B7ebZqGlPP5nrf1cJ8dGzkie1JkFH79PcsQ1231zaryIslHESNtpEEAYvTWfMdGtWqkDbNChy0Nv_8wtF8FYOfwHF1dqPAzYXiHzPbT9s
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/398f5dba-3d08-4525-9ef3-846a0bc239ad?v=-8P7rmYS9I" group-title="24/7",Game of Thrones 24/7
+https://nuvia.jns.lol/stremio/play/398f5dba-3d08-4525-9ef3-846a0bc239ad/index.m3u8?ticket=X6XrwKxZhIevbDEt7xQJgbHRks3iXN1BPf_yXjFjZeRfh-IUGuTGvS2IrXYmtV-a8WOkEfu8FIXqLNKxrk8wxoHdoRa2qJ_lS7wDLzbpj5Jppl7TVLwi7Y1-A7BlLlzpm2sR1AZ_avbqajvyNRZfp1O7sQhrb-n_FnVoL2K3eQJaWpSobLhjJxRTp3imHCcLk4zmRVkmCgvnvmx5g6rClPrxGubpCRccRn0fVrvzLiZf_9D_Jc7gE_3pVlETydFNZVvfmTVxFyX06lEAb7tuzvYXA4uPjmRSTiijwcKPkAb6kDd9Q2CDSpQeMKxHkuZiXz4qy04YX-35-jospHlsvvmj12Yjjp1NTUZfExhJrqRg6pZf
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/nuvia-icon-black.svg" group-title="24/7",Garfield 24/7
+https://nuvia.jns.lol/stremio/play/6818438f-77fb-44de-9a53-c80410777137/index.m3u8?ticket=-_CLKkF6sDsK4-oVRBQ7ZsD7PRoTyKCz-PrEqe8oneJqJz_RXuMJ9na1EkWr_kUkNb9jlozoCbKHuG_KdUlGqhma--WIrMK9qRy0XWyuQStAdWfTKjFXR2cOi4cLbbrbBWDmbjYg9-ulf6Qrb4pANtiAKwZD4kfJpwWMS-RNbc5XnHE6byVz5095t5XL4GuPJOr-npwew1cdoU8MUZ7PT2WE_QWmoRoeXxr1xA2SodBilTnW9v4_gHReGNtDSTaVc1-_3oHkOH_0-4gIYVDZzLkyQqKF6KiamzeMLecGwcr0cHZImopMWkLKWw_ZpSNUr34VCImkql4mkC8HUQNSgUV05gk3K1I3YDiHiSkqww
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/39f93d79-f3a9-4cc4-938c-c56ab5c08ea0?v=fWu7OVXTTW" group-title="24/7",Hercules 24/7
+https://nuvia.jns.lol/stremio/play/39f93d79-f3a9-4cc4-938c-c56ab5c08ea0/index.m3u8?ticket=PXO_jM2b-dqTuEiefhUYiveoGKRp0Sn6JTINWWVdaz8I-5smtcsuFhm05yM-t_HUqUz3XCE0F-vY_DEU49KKC3EjZhk3O5Xgem1Q6Aq7fIvgps8kK1t4Q8kQJP2ovcDJ_qag3UMbB9rZ39YnyTxfhPS780UpLDcubvVlGh4yO4eDUAfp2bkysYOGMcwd6moG-L2oWhbJibiJ1BpvCrifaBxWkr2qJ1Fe6iJKx-AiM8xdRC3hlcwZYAfXYMVG1q0YiOOSDuKxZ8PTDOMRpQn2ZcBoWXMgkMVc6Ri7B7Kyx5eHuXnFcUSxWc3V4ydVlxkewDND-gMNTREw94eRhEThYq0Tz_3Iuwp0XiEZBQYsBg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/bd5abb06-583b-48e2-86de-de65a7e74b7a?v=TS30_VZK73" group-title="24/7",Hey Arnold 24/7
+https://nuvia.jns.lol/stremio/play/bd5abb06-583b-48e2-86de-de65a7e74b7a/index.m3u8?ticket=h5hNl7_MZ8g87gTljJyyx_NZ_tdSuAHoOuh_B2j_HA_Jw-k5GkWw15ezjN-y0oWj5LDmyUiLadPZFq5O6eRzE02r3pqNTcazutkgKdIsbadHFQ0kmUxZ4dR8a9znCKbeJvK-lD85B5w6-Eps6ZI9iH_KDCrT4XdxGl3b1iNYxqXTlRIr2iEFafFdaR13638lxTYwrjegYjBvcnihaQzlN-il7Y2yuLYF0mfzyZ8Y2kvCsZ_pKsMTe2yHaMRKz8UmvDF-xzT7Ok0ztA_z2ZVWblCDMH1tRjCYcXushLa6DaOdbBX_mPrxJcGAvCOqidZcp92rbG-uLiShJCii8GcgVhbrKXuDxOboiw9Equ27U8E
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/1a77521a-e915-4446-ba81-ca68db86fd86?v=Gpw7ev6LZK" group-title="24/7",Johnny Bravo 24/7
+https://nuvia.jns.lol/stremio/play/1a77521a-e915-4446-ba81-ca68db86fd86/index.m3u8?ticket=07SWbTHd9iuenJBB48kqFgts4UAZEffafU0KYypgLvEdSiJdVi8smsDdlsb6q81lU8004mxYtSt7QqaMAH1gVKbKIANpY7dP59o72mVKlGjBUYp76aCZe6-yQUfbI4k0pXe_OAj-r3KM7ZEL0kAkit9sNw9QHhvJ4hwRcVqDzegj_4BgOxGvzQuai2zNaMDQ1K2dV2o0d3XR7dogkfm9fakYugSHiAzZYqvPT8jEGs8RY3xHwFATlpLDWbztXtM5WTSvLqLp--h_9Szubg1AITL_207KDkIpurdwD3InvF4Ggo10WNvaWTYM_7xkC_GsiqrXC6zhOBxf0oGt6buJdhCgwUKpwdfJPUG7jaAc-QMJvA
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/08c3879c-e89b-423f-974f-fac33e8082e7?v=fWu7OVXTTW" group-title="24/7",La Casa de los Dibujos 24/7
+https://nuvia.jns.lol/stremio/play/08c3879c-e89b-423f-974f-fac33e8082e7/index.m3u8?ticket=W11eoWtzrbaeguS0vYPDa3lasuaQg4m8jLC_ZgbE53c3Igf5luwi2ywoSEvpe61Z_5fmcMbWx1l3Dlu19RLCeJK09IugtY6e4LBHU7TpE-HUKegZxYlWy3fE0-POgOJhKoLy9ygCMRAM0kpP-rYlBPHutmQBJPsOG0bVUGUii-JiOa5mVXzm5ZZXMbVlaqeRioljRHrmnuryNrwvSTT3QjKeaQ2gtaXVBq5eLbUtroock6k0hFKzCNNXqR_-d2ppKbdQ2RGqorJ_3HVPQR-ZqTEylmdq4UTX35ABkJF0734yYsEboJyN0ODCAF0ggsfvNJQMCWz76Gq4IqQt3aBotSz3SugNsLt99FPa_J1_6tGt_ooL4xV7wiY
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/3659cdc4-0fea-41b1-a285-ed37dbdcec59?v=LaJ0TClK90" group-title="24/7",La Pantera Rosa 24/7
+https://nuvia.jns.lol/stremio/play/3659cdc4-0fea-41b1-a285-ed37dbdcec59/index.m3u8?ticket=P6IFmGQdQh95mc3ki9WsrRCxPBHqBRuW34ytWBFW8mnzO8o6J9fEb3tk7AAJ1oibNp-0N-N2RP6poAQiR0I3YfRe5RnQ0SX-Vq0x11w4-VaKGtn1q3gevmat08FKltgBV_ZmQgP3z0L2jHbomqcjCQgax3Yfp3SjYR1FZ3XBS21vZSBlAFOvSHfZnGSUtLPno_uBFae4p57Rmr8bYDVz1J_oOq6CRkZZu-UH0C8VX7hOxWl8wNffNGHnRGyHoS3HUCcfmh_OgBoc_zv44LWce8-TgVmPG4_JZoi0G3xirwar2CCXS-KdvNoPgXaNFoaQLmiyIfumZg7w0YTHwfnO3N0yOUgQQla9a1Ic-JwoqhhqKIuq
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/00f3683d-faac-4ce3-ab36-6ca727842f96?v=fWu7OVXTTW" group-title="24/7",Las Aventuras de Tom Sawyer 24/7
+https://nuvia.jns.lol/stremio/play/00f3683d-faac-4ce3-ab36-6ca727842f96/index.m3u8?ticket=wapzkKXNRxPPhCgaDJvrmRyhKk6P6BRSWUFmWSLFphx0mW7RCokkG7U8vhB7PmoJ2aYxwKuK22UTwZjOFM5N1Eo0d_d-n0_6J2Jo1d_exTBh65H4GqWGNqEmNGTrVmUt6tbfI5vV3RSYPawVWj-K8ABTzH38QK5y-PPxgWB55dH83veAoDa7Eqhih_bKNK-rfbqrRpPJ6YZXvRlelMnqTpvmXIZXo3RP_q4MaOSWT3GkLHz_9DeVBJ6v49-EydOhhz-sErk8ZDJsbymkLKYQeFUWDFwm5aXru4lpey2NstB8ua2xOVaf-HaOPj-rJVzkC3_wjoji6Jw3Vjp-sFdI9BV62GDPOnbaetI2WhfHFJnEwj8es2G-9O07d3Lxnw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/e3ae1734-a88d-47bd-aca1-d26fffe8ea21?v=fWu7OVXTTW" group-title="24/7",Las Chicas Super Poderosas 24/7
+https://nuvia.jns.lol/stremio/play/e3ae1734-a88d-47bd-aca1-d26fffe8ea21/index.m3u8?ticket=vQDB4fAidsX9i4r46NUSPn4K_LgoZw7O53hO5ISkXB_-q0o7cO-30fDUVqfl1XPE1XKE4enabaGaeOL0QXN4KdFNgKRpyUI12pynO9GIqr1ZovCxvvIHmiLxL-ZT1Ct70v-XjCAh52c9fiXN_0DYznCN3kAnqf6DHnh7PMwmWZrcCkT9G-tTWpZmTxd8TWu0lNbEbDgfW5AlUJznNckbvKL4r_Hv2PQgDRQq-KoLsLUuqtx2P0OtDIZ54MUFQf-BViXRtWLlph9clX0056b_IUDsGjOew1kaZiFtnitb3qn15nTXdqZkaIC1SmLnXVm8FiQblTu9xgMEFjY4hRTdthfnpWs9GcAf0XjKVBM-iYXLToaVXJDpFt4H6pXikA
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/48530779-3478-4e6b-ae40-6df7159b2ae1?v=STd-u7Ig9o" group-title="Animación",Las Tortugas Ninja
+https://nuvia.jns.lol/stremio/play/48530779-3478-4e6b-ae40-6df7159b2ae1/index.m3u8?ticket=C0X6C-TEtmMuZyg5p21jBN5CrbGlgd4I-Jy5-TmhqNSWP7re8hXDvOhMOMBj11hRojjww4BNWxVjMGTsnQ3DICyqMB0KZhjokiZhXbJWK-p7G1LhDFbxBPucbeMLw7sBUBK-OI2akTrzfi7UGc4CSYsNxiOFuN5Pwh9cjsfJpS0O4WT-KBHHQibCoockm-0IhHW21qAHM7Qj-IradFO-VX3Lyntrb8aALkSK_GMPxjKp_L1A7s37Q68Ib9f_4zAARaGgpHmgIAQBw-Y9JdHO2qB3pHzNyED6T1nvyI_q7u-LWg35YZGoEHnozXmRdZqZfaNUKqgIS9_Y4t8pnBIwAZzyBwe9QsJz_cis-2izXRRFdvWiSubG6zrXX2wHj-KFmKmUt7rBu0iHDuYoaC-fLK1UyQI5tzA0Gg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/16d83637-05f1-44a1-a3c7-7cbd277c5117?v=QrpR7SnI71" group-title="Animación",Locomotion
+https://nuvia.jns.lol/stremio/play/16d83637-05f1-44a1-a3c7-7cbd277c5117/index.m3u8?ticket=YBE9br76JXlvE5dJtavwkwIeruftVlkm_b_Msfi2BwVvDNyIn9U-RB2LNVxJ834iGPuaTvPTThlisqV5oZU8qPlSnp8ftDLUYzgyzHP67DVj0QIU0MjIbKnTacDWSnbmRBygIMCRzAHwY3bUeW1fgmsvFd29fd9EIniwnPmydxnsyeVjwYyw_gErKBsZ0LCnM5wBk0OOp7PxtpljmkReQN7Jbhib459Pp2bboOh3DpVAwPRW98ZEBWz4NIb9yqjX5eLNUNxD4lQ3n_4vV9Ei_msASa4FGIV4vmwu7gzB458VXmfuN9Cc5ZBqO52q8pMq673nAkbCYxc7G54ZhlQczpK3Ea5PB4q-UoEZPirz
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/f598720c-e779-458f-8011-953d3d360138?v=r2Hh6mQqHJ" group-title="24/7",Looney Tunes 24/7
+https://nuvia.jns.lol/stremio/play/f598720c-e779-458f-8011-953d3d360138/index.m3u8?ticket=S_iMXJ1jHdB61aKg86uPIiKujZXL4Cjmh0yLqjKgKp0f0xlC25ATdd2yM7erLxngRsLuHHYJM_oqlwh9xgh0ZFIBqOhyKgScU9d206RWvMWN1a7i8SR_gfnqx2O-xw-PAfxOMkd9QTsdIBbcXGBXZihRcB0QbA7Q0Kp8S9hBLlPK6KfXzFR6NAc3Nxq-ebGwUQOV8d1yTxQc98rNaEKjZNtS-sbZJ18F2E-2KuIg1k3LhfmVZmEJVB5EoYpxqmYG_QmJZySnDdRVYgIT9IZW90a7lzkpBTTXppt09Rg0XxXc2v0j0e6dwSJLoQU3urhNcPdGSLAFAsPTqjXxmVJ94SRbUYQ1_qW7oahb54Hm9JCT8Q
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/c43ebc50-4b52-48ed-947e-1461128858f7?v=nUR4u3tgYa" group-title="24/7",Los 3 Chiflados 24/7
+https://nuvia.jns.lol/stremio/play/c43ebc50-4b52-48ed-947e-1461128858f7/index.m3u8?ticket=lQXr9nZG0aBinX7G3QekrETQFw7uZpPn0oiUmtHaiHUP5wIi1IA52TkZof0UuS4kLyjzKuG6GrCu_KbGFRanZDkSUhn5dlkFOIx9FBG9R4WTcOrb54pbGeBYFzD-z8PC7dHphSS2Z0Ql4C359drPkWsfnct_AeVZHlk6JqCEmc9BQt7K7l3DEMl5eK6mkSgMeKtgSsdiTy31Bf9JWjqrBZ-5Y3mgSPCe898QVar-EPM1QoOs_kygS3lE386QMn0GqQuE6sH89CukLsbU31Lp0fDnvxjo5lqQ6M4RDx7LY065fZg82a6fkH00gxSbFzs6AmYPG32v6sCndWZ6eZ9HlAKaaesr8c9j7c7UOKcaRtNZwVUY
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/7270793c-73b4-4318-afa2-1390f484c9c2?v=fWu7OVXTTW" group-title="24/7",Los Chicos del Barrio 24/7
+https://nuvia.jns.lol/stremio/play/7270793c-73b4-4318-afa2-1390f484c9c2/index.m3u8?ticket=3ZaANaz6NBRyv2Z2CmWf4wyRVRBJpDUBppBdF5voZPMnr5_NngASnCaIR5BxKVeb7avh7pMs8VZdQkoRm7wr-m9_Q3hrA-B23qOaKq9sYEfFnqEB5k9leSeWg1KSi1_NhCwSxopqEIo5d4RSYGqsmiSCMXVxmN--F4RanQM5rF5akD_h6QJexJJBSwt0pHNCNxrDRQVIpNgIt1i9OGRhG70nSViIhFBSUUy5LgosY4Fbt2X5s28N1pH9GSvWknfRpYuq2piwAVjiaGyiCQvQzJ2j4IN5SYUTNj6Ny7fEovbuRPz1MkdPCXjhg1xDBk1O63AOYl1sDN1RzSbUZoaqBwky1i0CV0XrKX82naRCcZwyeM8-cEnDGtk
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/ede4aff5-448b-4977-a585-78c02c7a73d7?v=fWu7OVXTTW" group-title="24/7",Los Expedientes Secretos X 24/7
+https://nuvia.jns.lol/stremio/play/ede4aff5-448b-4977-a585-78c02c7a73d7/index.m3u8?ticket=WuT0dzXNdXe7ycUblND9KaVVXXxq0CT9g9kOyGRUYSerMmFUCTB7Hb_hZR-NGVPI6CUQo3cspOh-gcPETvzCRC-NI-uG7wA5rKn2yaQTskJx1MX1RsCMK4cObwA_-SCwqoTqi1eskmaOVb8IBXSKwCwJ57GK4oSEhz5DW-pt1VKd9fgZBK1m03Xp32YD8yfWr6vcpgJlhZfi4V7hO9vsRzPC1rkljOCr5BgFjkEKkD6KbblGqBD8AEO-3Q_UhzM8ilPFOOBkgKu33itl-kDqTzXaECMN_AUD-MtEu6wyIxykggI9CzvGuPKJ5mtNtN7M_LkW5utyFdzxqKSKvvOJi7fwJp615svMz9cb8xM9YjnjKX6pSmDmKF3LUcAN-w
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/4e359e99-039d-4ed8-938a-90f1dadeb5d3?v=KZyeAFsIrw" group-title="24/7",Los Picapiedra 24/7
+https://nuvia.jns.lol/stremio/play/4e359e99-039d-4ed8-938a-90f1dadeb5d3/index.m3u8?ticket=nyTVKX3PAqzMi8H9USoJfTMF4hH9mkREg90oHAM5o4-UXnKp-ub8rUM_tUeHSrztr1oG_oGEef3HbCPpujbZdOedEbU_PJ91oEDDY0XxGdW_7OBF_h8SpkuTXd-F1T97AIUvnHmPMRoGwA3jgP7p-oJM6KV230tW-TPOyuv80CC-_J7a3u4FiXYgUnR_titF6oM3P2l05jOxWHDiNQugJmLWWk-Mk54twL8LUhGpOuCeiAtMW5g_1Y_uOkAqcuz6yr0OOFoo4xXf5vufGg8K6x1f6JtbsjnNsbP9uc0J9SIJ-KnSiv7KfJMMEvRIEbLWx7XJ_VEypWs2nFLC_S-F_hbvvYxKsgSLAAAUercqxXWGJQJI
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/cb987c18-7f6a-4d0b-98e6-fc71debfebde?v=IYs7hvcDWS" group-title="24/7",Los Pinguinos de Madagascar 24/7
+https://nuvia.jns.lol/stremio/play/cb987c18-7f6a-4d0b-98e6-fc71debfebde/index.m3u8?ticket=a3ekYI5c5EhfMQe4yfxPrPdtCgE_5PN2RnA72sQsBmbH3Jp6oTljb76xDGgxfDeFBjM-rJbjElx4p2rrRol-xIHPAiuZb5U7ZJhvWZW6kejsJhh6WitrR_PseiOLiaCUDMzaBG4RQzsYj60IYD1W8qTW2Id6-FpKC7z2gglNA8lg7viQQFdKCKlJVFrMPGCRQGx6KTBv88HzvrjcHNqRdJEj5B91XsdV3cwPCfed2a3vl2R_1FiAqxgWEUbgLO9G38Q9D0-rWc-cYMlGS2APZU8mBANqwhcjwjU5QAT0I1XeQXv1NJT6WrSGk22V3eA61r-L5F5GnSu9YA8K0fKQq5VnhygfdojCpqGutzwrEL57Ahd-yfrYny_A7Cnfqk4
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/438dfab4-40ca-4354-9d7f-ae3c44acb1d3?v=TcryYBc2VY" group-title="24/7",Los Pitufos 24/7
+https://nuvia.jns.lol/stremio/play/438dfab4-40ca-4354-9d7f-ae3c44acb1d3/index.m3u8?ticket=z_ohc_4KXbQvifcQvUbMBJirYkfduGudMvLjjkDV5pbkEjTctRjTGDlKHIe47jQ6TTy32R-IH_Olttf4-m0cvpva0ySZVr7QFgsPWdG2kIu-joo09xx1dbtYQCQYb-E5meMJicu4tLKkFwWpRblnq4RtUwI8XlHgqgxOx_UN-lNWXVqgHD0hExCs19HC8hwSAkxgA_UuZuC_0A2k9Qok9QGIOnS1Z8udeijJ1AiRrBDdHjhK-kkT5evldBfUZ8j39RsAgdFdduzQ4_IxXflLvQ2A6kUdOObhEpwAHbkLK5RE6UWfjAPvKHU1Ufh5fV4is-VvUmpjACac9GIrkVYfXJWPEMhYnBtZ0quZP5TIlKsl
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/23968b92-b28e-450c-a5b4-76478a2a1d8c?v=Pi7hC0RGpN" group-title="24/7",Malcolm 24/7
+https://nuvia.jns.lol/stremio/play/23968b92-b28e-450c-a5b4-76478a2a1d8c/index.m3u8?ticket=YCSPrtHZSMraVQdhmGrfUc7DHl_O4EBt21RuMblrkC50JJMn1SxBN5X-wkVLmQqJQN9QOmBF5kS3DM7LlDrKHRQAa1vRCHHCD1QYf4QCBa4e9ys-1KbnuSgK7nDbGTFhvL4gMhCG-kTy_6L4F96nWDUwBhoISqCi9JWmbTqZVNRz5fF2A1WKKoM0dXZfbcF6YGIwGFh1ZL8i-2By4_CrOwKvMhacCrFKsfoOjFRTQKZ72ihIKkcg_W2pZ7MlwBv3zgEYPCUi4dXRwEKZ3gQ7JbF3lg8WH6RQCfNCBZYtlAeZOn252wmNvEfTeZWu4RIqbqCz1s7sdGdzl0gZDyZ6UGX_qq4FqLAMlh3AJofY
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/ef714836-b40a-4a38-ac06-c63a8bc2e877?v=aflIb1EVXW" group-title="24/7",Mr. Bean 24/7
+https://nuvia.jns.lol/stremio/play/ef714836-b40a-4a38-ac06-c63a8bc2e877/index.m3u8?ticket=26orwQko4bwkFZxaUrvwHVJBwd8-tT8p_9p7uU-EOPMxvOAp6tY2WmYB-zIF6DwpL7VTHOpA3S-f6weF6Z2F0oBxTq_UXEFqHEaaaFoHwWEADHUkZ3KEcPLk76nIGYvbQaHxZDYWHHDFYPyss0oxSFbDA6wfyvQjfVVvLwvtzLRZ1PCfGX0g266P4eGJY4cmDTNIb5vqeT_thyCgC897YQbW6B9E-ZHJn8bgmraDZhHqouNsrvpWhSgfVBDLA0ADprDO9CWeFUzO_0Mbw1vhX-4jOS3ijyswn4Hw8OXnFOUeIKeRa3I-VdE7mddJl9WfwIolxDrEI3X62hClMDgEwA-0NvYcvQPxFMCMxKw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/adc5f0bb-2351-48d0-a9b4-c7ed9ddd90dd?v=_mmCeonKHz" group-title="Animación",Mr. Bean Animated
+https://nuvia.jns.lol/stremio/play/adc5f0bb-2351-48d0-a9b4-c7ed9ddd90dd/index.m3u8?ticket=h3YVJgibm21tbLR_ZxSLEVGgONGmBUNetktdtaJZ7fttMC4yNp0Kycml64dlHzMDjc6_YahfBBahot3kR5-ctHoiFg88XUyVVfaFa_22O1NhnqmQjQSJZF7JOTnEn5Een0WC-GKVbgSPMtm5ZgxIr6XjIhnxyFgmzokzU2c3mameubdImy2PgV9_MJj0ovkAF_wU0VMVx_0p8UbEeNwXAAMndvUXehDJVm8YX6CS3H2nUWFTh5f7CmV0nvaRMJnqVONDE2xL_2lhTdgTSkKPbGkIdsQOBlywgC8wihtyH--sucU0g9fnNKxyVG_AwPNZVclydZu0jgCqecpePB9R2orWuKXhOMLocZZoxVS36JRs7w
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a6c66497-3372-4991-8258-58f3d3d401d0?v=Am3SBxbS3P" group-title="Animación",Naruto
+https://nuvia.jns.lol/stremio/play/a6c66497-3372-4991-8258-58f3d3d401d0/index.m3u8?ticket=4xhyJLjp0Muko6wjYBA__0663it3PssXbldYcF7pTLEaEviHR0qhGguvH25zIVrOfnPtWCXgb0IapDBI0T4qUUnSMyrF-UXlnFnSZ9bQ-yUXws0Fml_4uFgG0M5_kJhEToc48UzYWolfHxLEer33GiLv9V1Oh_CrWs-Yr5Z0LfmbzTeFsDkB1nuo3suqi3dyJdHCkNIxnQIRD3uaFTjwWuURsfC2xkfiYjxSVMs3vR1YJS-th_otTIbdfIvBWfXsqIg8nhxXMzdySQfG-TK2RFKmqbqVsvVN1lblX11y0iR82nYJ93fqCrtzMVx6S0-hxpzxW1GU37ynaXZtVwiILNqc_jU1hZ5YLWQtg27oYoQh8uz1YYIIVgrh_eW_8S2Q2vKvQaqPI-uuIjSYCYQC
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/d9ca0676-7382-4f5d-ab78-4aab60e7147a?v=j8S6s6RMBq" group-title="24/7",Naruto 24/7
+https://nuvia.jns.lol/stremio/play/d9ca0676-7382-4f5d-ab78-4aab60e7147a/index.m3u8?ticket=PEOdaKMJdfM2kaJQnTNuENOeNOwuwXA7v3TOdBuGZiQBeJv7v2wy60t6kq3VrpLxeAHnV8TiO9CkdfQ3nmdQG097DX1uyIUtGG5emUX7PeaE6jJj8iWBh5RCB_G9wpKVwRUtncBSAWvDnVFxGwDoks1JgY05GUIKRzEzKLH1GGigeexBvOfhNJiPrnEn9mtzXOTLSomlUzx5cjFK02HVazHDffNyySU21x5tBh2mlmg7Xn7KR0eXTdFhcKw9bbba-4rwFcAAtDgFx3Bg5gbYVWg50qymJj8U7l5XsseN5nZmK95dFHqfkegawe3bFZnYIkNnuA3TcDpoIfsiea-ucaMEYxb02yd-116JBkA
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/8ab7afa1-d4b8-436f-8499-2948c425fe82?v=vECdJTZwI5" group-title="Animación",Naruto Shippuden
+https://nuvia.jns.lol/stremio/play/8ab7afa1-d4b8-436f-8499-2948c425fe82/index.m3u8?ticket=xI3T1xNVLzeHKN3eMHF3fmUnCIeC6huEysMzQPiIxmTvJsQPnjo_0WorZJy-3TxQPekjYRfjqIXXeLy765LOt4lfJMD7WQSI6RQH1QlF9sjxH0f6BP9P5xncfU1znq-PHf34h6jYrfBtvsCwWQpmg8RE93rEeOh_QGn5-tfdLALQ0_s72BCJHyLehcTv5EPaYNermMbIsJ-3nTj3XIzJMINqoxylN-xnPhGHWB0xMuxAmfzHHNTNvjbT_OJydluBAxIudIYkSKKqIv_1p6BkTE-gmvinWcUrmsRjAM01pwXW-TVuDiSFltF9yoHzvt6OVEmpHrPalJVxhNAjNgp-zXvtDNRYQTLSQk1STYQjJra0jYvMbjCe_8degB1l_ldnJcOkeSXZ4a9075fElTUZu8KEfJ9fYNXa
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/483314c2-5396-4aca-91fb-91894dfd4f8a?v=fWu7OVXTTW" group-title="24/7",Nosotros los Guapos 24/7
+https://nuvia.jns.lol/stremio/play/483314c2-5396-4aca-91fb-91894dfd4f8a/index.m3u8?ticket=MMcupPm-X3EWmJeDy9WSnMH-rT4pGnMWL8ePFrdYffualU89B_GTWsf69MKNxHff1CL6f-GAsmweR7jpF2zH0qoiHVdhsEttkwSJ0lAJm1r5xyLUiFiLoiS5PieenpvNLPsc8XFlJZhxcbTl6xMZhsNrYDcXnRXW89KoyEicnLTLAxDhPCJo_yraxqLWFI3A0U447UwDuCr_vfo76dlv93yvVkF1XOHs82OK_lC46ssXSJOaOCt7BABu6o1xWk8O1N26ta_9o3FURb2GjcaoELpRFGatte2jw6LDjUW1nkovU_BhicNKjd1j86WpDfhQbX1xW9FGyxuxW6WsCRzP6L8IQp1V1nl1A0ZqbRbXjmtipyqcWx6twg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a963c666-f8f5-4187-93d4-a4dbe85b075c?v=z6StJyTvy4" group-title="Animación",One Piece
+https://nuvia.jns.lol/stremio/play/a963c666-f8f5-4187-93d4-a4dbe85b075c/index.m3u8?ticket=01qiVQgx23SevBP_Yyi_J24z8GzFrHoJiutV6CoiRXmgb2pO12Ba_AHLkiwO5QMau-ucjW1a79xyAQvL0UgsPok9Lg8Bhn24xK4zP1KlIvROuVsmwhdFK5wGZrb9oYkLfwPx5ZwyJCdTisx3gIEqCMytJEm7asQvrzA9sSP2yBh9UNQk_bZOCmrYQUZoTFgZJT1c0QWAgRMnAkeAQr4HwMhgiyI26yn-4hbCN7O8JjIYwesvB89c4_U1uwykMKsrH8THAMupZKqSFCyy2TdY5vJl4sMoSoJuzIKIvKL7drvfosy4Ik4-lPCaWDjmtAgBiPHH8YURY73NNtzPX_1tdAovLDHreJJNHQWGLQfNgpO6cgt9aM6nzE7Sg2KLIl-XgHA54hFf4c0coHbtnu3WxJo
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/83fd57b1-ca8d-4240-bdbd-34e9de34eae5?v=mhX0LGnkde" group-title="24/7",One Punch Man 24/7
+https://nuvia.jns.lol/stremio/play/83fd57b1-ca8d-4240-bdbd-34e9de34eae5/index.m3u8?ticket=3zNHwv8tkv4P5w0JTHV8ZEoVrG7KHuMocDyt29FpnMlv-5UZ9FrOCoiJwzzuKXYrrJ9QprpePz2SLkuLLpQnAcPTsr3gKvHPl-5i9qhAzczwUsWM9SRpsK_mR1sPkWqUBSQJZvVlFAnpY3WzIQeuaBEX0EG_YnB5oSwW8oMhEoYsq45C3ttkqyQEu3ykAUnliTyq-sBTYZqTEz4BRw5Lec0mPKRR55H_4Pstr1AfUVvIx7dIH0ZY7vrwETEX-27AgT-m9YkaCIQl2H2YrvwTJcAel6E5SX8x5N7h4BnZPJSwCffiAxIje52ddX1ZWpM2KREQLqlTV3Eyg52e6WahdFMB6lSVK7WkW42tZzh-Fqsd3A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/280f490f-cb55-4aa0-ab27-dd5e6b964524?v=jw9csewbnE" group-title="24/7",Padre de Familia 24/7
+https://nuvia.jns.lol/stremio/play/280f490f-cb55-4aa0-ab27-dd5e6b964524/index.m3u8?ticket=K6OXAT6xbuyLlXBpm77iYUbbLwKiVnRiCriCUZG_H8lK0h64RF5O_660z6ptMvX-s2p1ML3sCEViPRlo7LnKsRrNL6vbCqVTza2bIlSUuDxdgRX2pFacdOReQsbxO3qj350T5ZvdDDsRKmhJAZTpa8vn_07kFsYjfcCDg-IQJcSb5Qkpa1u2KKg1Dscn_vDbt_6DyhXna2AWFw67dYqx_FZ-2EQxeKOAWEsdClhNRJj8wiY6QsN4-AjRhKGMhggvg2NmjEcGBPgNuFadBwdN9c5QKOr5H8khVGoj0T9xA5N9c9gbATW4qQ8qllAnAfdqFGzl3mJOtycRulbCmEyGpgDB93vQW_ozbYCWnDsUKVaCWICUEw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/a7b9ce14-aaf4-4864-9a43-b80e138e568c?v=E1KUQM1qDk" group-title="24/7",Patoaventuras 24/7
+https://nuvia.jns.lol/stremio/play/a7b9ce14-aaf4-4864-9a43-b80e138e568c/index.m3u8?ticket=4uEUi3zPgCOvShKbcIdwqn3g79xWoOjFmtRCqxtyU0CUMakKfLfr07vh9jHFEmA3VQYfVuvZjkXIYj_bbFqaIbltbADDtIELrfwj355_wXzGltwbbdRqz6prSFBrXzR1SA5gXYDnOq_d3gRAvJ1VyWIYRclTIZfLwuHolNDyozYnI38q0a05VV5gprnu94-G4bjTEBiMCiTJL0YiQIaXioR-CphCaHeGI6uR-LLBWapI9D3bjE1F_jwL2p_wjXeE_zXw2U8o__NQixoGK3zBLgl1dH5bFcruKcN6oDxMo_IrA3YDAUeM_u1UPW4__1WeUbM3mG0Vt-jeR8ld8sidNkbJUsXYdBwotd1YIWAJ0ED9DzRU
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/0e0852b8-8710-48cc-bb39-b759d8e1e33a?v=vGprcKfaXy" group-title="24/7",Peppa Pig 24/7
+https://nuvia.jns.lol/stremio/play/0e0852b8-8710-48cc-bb39-b759d8e1e33a/index.m3u8?ticket=VuBpL8WC5XEhCUZrfF-DLj_BMIZbzAwmpoZsopIIh1YJ0hkLki-AQ9OdBirlV-BmKwa0IdRhKNeOiGdpW3rNn-AokapyZTeOcA4lrv4ELoN56T_6imlbsqh6JVsrDtXEpVLm_ab21UwuZcuUsY2yQG37CQLhdMj0xMuPlstYhOy07QgKav0frP4PGyYS5xBqqlPAak9bQCu3HiO_bEqlGbxbenFiBPqW1vmC2ApHMl44afaWX07sU91XIEASbA5x6k94-UIMWRlQb_29xujOrsvSWsENKj09ctDs48Kr56rD4BxrdhV5oigN-Y-bMTamEXfitcOmssJp1JJRlQB5dlGK4hh6foSd4LjaXsabrw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/e4674f58-50ef-4121-a2ed-ce7e7c522cf3?v=Y6nPm8vVWT" group-title="24/7",Pinky y Cerebro 24/7
+https://nuvia.jns.lol/stremio/play/e4674f58-50ef-4121-a2ed-ce7e7c522cf3/index.m3u8?ticket=HQWLP7CW-j2-Cy2v5FKzv7AB1YKKZGlFqNSevQlQNYcQjaVW3Bo2yR-LMZtJgmPO1PSZUkgejsRv3LxFFBonnZ1Yn3JwetQK2cjw_8Bddpa--ogSu5os9aSnX_iXA9NU2ZsdgKzeJmOLJGGcOpITIzyOb8V7BaHp5uiKy-G8d7PQUcYKK3DYuFWnKzYaDjBJ8GkxwEcQjBCdqxYFWOOYC9pF7TlTrHuyB8NFlC2JjnppMhFToP5u-iIhFUqQGJ_O_lu78qmOAZU8_hdS4Hg_KDaOEwSsfH5Ft9P16_2sopEsjVXuTsMESAgTBcBrdavK3UnffK3c1QMCmiorhQ0UCDz64iZBS6u8kx8CorX10YRNOp71
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/574c03e2-aed7-49a9-b96a-63d3d5646f04?v=XYuZvGbjDz" group-title="Animación",Pluto TV Anime
+https://nuvia.jns.lol/stremio/play/574c03e2-aed7-49a9-b96a-63d3d5646f04/index.m3u8?ticket=yX-METopwdJv88TICYUMGe10EzbNKKypeTysfMUsHULYqBlax_OOADd2iO_AEdB_-PhEM5mJFNdo0oDkuvUsOq0DDG93wICAtKM4n6rTMX4xkToiiLvB1yz1R6do1RQMBNTgOZj4FJGkFPRn7aD7j9Cui6RDkL_1QHXH-YR-jSON5Vt8XhCcpcLrxwVAn163y7ipJzqA4-Q688Dp4KCw24wSdjtH1H5i60RnZfC5XCj4gqe5QVFKgZIsZjfDx-4IzupOF8xp5qd8oGrTK4oXEy1RXTZdX6Nj6o2EmnQ1WzAwAIBSpxayI6hSfydCjIWV89Tk8r-XZrDFJ8RumVsdYief-M31NUnrg6Qct5xrJxk5hFeG5nrRgky_61imOMovy01MdMkI3l7_56wN4i3l-f_sx0Fz
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/4e0ce24a-92e9-49f4-8868-db36557a45dc?v=BKDkz-E1Cr" group-title="24/7",Pokemon 24/7
+https://nuvia.jns.lol/stremio/play/4e0ce24a-92e9-49f4-8868-db36557a45dc/index.m3u8?ticket=Jci_uk-Ly1fWy22WQStoGgCwQGSg1repY-fCUsAOFLOyYhQJ7SZVSIbDKgd8vGzwZ5cmn1BzP4wLjOMlDI68U6P-qLzN_GjcndzIapmzS2-XpmmO-0CQFo0_I7BiA3-iHqRKn6_EFHuuQqQMMJCRmCAQ9fsvDS9dYWf1wIL92m28Q7vi7y8D4nYsmqpYc8XtaVZGMlzYIEmj8-KYVBGergUu7aueXiw3swBpMP0R4n2sA_6Pn9sm9avXp3hYeDGf5SxSkhExdYZ_5O8LXmOrXF8kc8wT3nOigShZpb4QxxrJH96rkrDafPtz4k90me1j0Rz9dw8kfcbkbpunppEwAhCp62sWS56y-5SSZdEX
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/40b71a9e-b92f-45a4-9bee-67ff24d30c5a?v=oR0oH2Xte8" group-title="Animación",Pokémon
+https://nuvia.jns.lol/stremio/play/40b71a9e-b92f-45a4-9bee-67ff24d30c5a/index.m3u8?ticket=HGWgA_ilgXrewYy0DCrAXo7ujg-VcW3W7CoJcGaTWn0QbMi5s5JKDjykMFwMAiyr6ZjBzQ9SQJ7ZJEm_z8S5m9ebC5YaasSjowQil_Dwr_7UqhrXkxCbkImJAiThnYtcQCLAPQEapSZUPvW3hK10RLSL1arHCm_5TowKfovDRLm22n0wAmo7FduSNHwz4vOGQWEynNz5dDbLZDBF7Mnf-F97WTR999W9zB6oyN8BRdX3ZrO6axEPgGx02XocGs-F3ySSN4IxRrha1pU360GlVxwZHI2lJbLakMhcGN8hBoWFLeiAcMpHut09jQrKmSbhrUG4UuDgCkODPjWD7eCY1rJxB3hETodeI_JnXdzlnVi6JOkxLyI_LodgH1EKCPRSoDgbDpp8Jvt3db_9sq2yrg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/ae025411-3716-4385-8189-82121c5b2c84?v=PiYKZlhx0r" group-title="24/7",Ranma 1/2 24/7
+https://nuvia.jns.lol/stremio/play/ae025411-3716-4385-8189-82121c5b2c84/index.m3u8?ticket=Ao2IB8EGvKXIOBlFRy4nnCvUXE7PjVFhihkhpyENSwacNMk4L_9QogaqXaWCLj-ryEUCw-f6T1o0fdZnSmybo7TrkSXJFf-iZaDJzxIYJN_mwTdo7S1O3TDTsjVk5FsJirrqBZuJo1QyhCliNAZnUdmeH48XngGUzyeMQ0w7h1PQFMUZfe7OWmNHEQ7fXRIgpajYMdlCCK5bcH6bxwWgRv_m5O3sSJpGg__cW2fXfX8xoNbeaVBIxJVr8gwGC8a1d8n3dehGEz5ANAhni506diPKopbuxaIlJTVpuMEAu9aQr_hfypvHfR_R4KrnjbDOOVJ4jFllsK_iAeaGzUejgzjdtuC0ZtQiAO392Y7q
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/84a079cf-a830-4baa-a5d6-b3f7366001b7?v=NaTazenjHE" group-title="24/7",Rick y Morty
+https://nuvia.jns.lol/stremio/play/84a079cf-a830-4baa-a5d6-b3f7366001b7/index.m3u8?ticket=BwxBOpWHId0zBLHKYQplhfol-5ne6tGfM8ZUGl4sx8O13ubin1KJqQjiwmE_CvAJo-vYnQlc-qhjMBwjQG05p-Bk9WXeDqZWO0F_hS5XvCSOtqhwPvDSewdD27msVx9KULe8Eca1U9wT2_aUUZqLxoz7FrHvGDP9WtpiwRr0HmVC4QxiKOGr6amcD2ibeiMTB5ryPeVIM-SbdACcfP9XFPXPs4AE_hJAivHwIuGIyOGfhqelv3H6B_7J8iuH9di2KtUGmXFt7__5xT01S-tPORXkQ5Lvm-n-jjBbgH_Uiw4w2uD000N9qQtINB3x9JvU3suaSZ13GtgZ4KhesUK2fU421xrziJJd0SENteQx
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/f88dfa69-738f-4499-b837-eed85a1fe4dc?v=fWu7OVXTTW" group-title="24/7",Rugrats 24/7
+https://nuvia.jns.lol/stremio/play/f88dfa69-738f-4499-b837-eed85a1fe4dc/index.m3u8?ticket=YVRH8Gni6DUAYg6-HaM0Kfkcz_stmbX1fM51m5dovlHAN9cxgpfEUF7e8w8ZFPX5R6XiuUUSR9nYuMA1hLOa22y_DE42erGL1QHRRgrWKKSBvLDMBPW_KePkLwXtTkwPg5qshAo3BzosfRgURcHNKKC1U-24CmsVUxz87rpjIIhXsUBAt1OtMKGUuHYzdbaR_17XgzRvdRtMoZJaKyXuA3-by-4k0LsUaEHx8oYRilPzcbuDvENBydIlweJNAudaSnqHf8bPJLASb76ruQGILPGjFSELvfuNJ-AqwmtWfMWwQmIfdGa-jweOcli_ZZYQu7FelkaIzAIYCM0PTC_GvQbYt28UQQGj6rQcnSX-
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/845bb364-cff9-4dab-a317-47297a8fa8f5?v=fWu7OVXTTW" group-title="24/7",Rugrats Crecidos 24/7
+https://nuvia.jns.lol/stremio/play/845bb364-cff9-4dab-a317-47297a8fa8f5/index.m3u8?ticket=dOtRbhD6bBOQa_mfMGtkjpYuNw87o02DlMjhzwBgupBl2QvAzcqqxyvFwC5d2tGED1yMNBdEvWvgp4O1_RdTY4MGCQtETigjz3_EYgig54XJYwh5kXpUV381HGmrdGxhIZSHp-UYRJGdsNnJ3rPiR1T95tzeFjc5onWxE2n0ZJnMLluYqt1fF9ZfTBxzv2L7VlqpHyQjJAEkI0uDrATmS-ltfTK2jCyLwApNMRjXGWAc_-cCV_FX_f5TXHauSEoiRkL-EUG1WVmCdkZPvcFVCHC_ukqgzpePpcKxzvhQluPI_sbuOw3sRfPGGJMtDU-Uy-S3UMobHPNv4JciTK4eLBkzFMKuygAl2XnsXdlci2OdANrbxlI
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/616358b5-f9a2-4aa6-8e1f-bb8b4e746147?v=uZdEEkr1o-" group-title="Aire libre",Rural
+https://nuvia.jns.lol/ver/rural
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/070bede6-b54a-4a3d-9b68-b0dd0b44089d?v=Bos0NnPD_a" group-title="24/7",Sakura Card Captor 24/7
+https://nuvia.jns.lol/stremio/play/070bede6-b54a-4a3d-9b68-b0dd0b44089d/index.m3u8?ticket=DxIF66ixJdu_PYGHyzNt-Kknwx9LAyPXAyOdLjA4fKyRqam6eFRVrPcdW0mqz_PRQleVtC_2yKE1xxm0FfIICBIaWWgHoLwlAN5PRRCMlPoaDq5TNmKK5paGoeNbZrDa3fhRcUj46RnUZB0LfCum8_ovV9ZUpvRO5vgTrUWuZ7UHV-MkGw_AA4rfzbeMlc5Fdy7GUSIIIoLBbBrLJAlzUg-lwwHMu2XIQi2duLTQ-V7_nOFLqkjEX_nk4UF0X7ePMSmNhdIZ60Pwz2SyBam_Oul1RMI2PtJNu1G-AzE63iT9mmrAVu7sflixvg86_n88N26bIb4VSHNLvwTNusbEUFGi1jqyhogFevfZyMWvdEwS2zm1omDj
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/aebd6d17-2852-4125-bd73-ddc82535f9ed?v=6PSKeVcxWH" group-title="24/7",Samurai X 24/7
+https://nuvia.jns.lol/stremio/play/aebd6d17-2852-4125-bd73-ddc82535f9ed/index.m3u8?ticket=wy9iEciffKaHZn-wph-_6zY5DXRhfwIJ4xaXfhljyUYbmXHp5lUNl-oaXSG-WPbR4V-jCK9v7Yh2j6KyQqAm_58KknKCQrjoMaxPVHMOABTP1eV9xiDz_OCWBN2SABeo9MeSrXlmfCPDQhwB9eWKlF07Vlie9RVsjTlgAWSAUXmzvjMiQ8v-_LvZraf6p2Rewc2xh4fLKf5ICowRc8kagyYmlY2tBy3sje0UDdYurN5BmIZL10mSUhYj31DegE5c3TLNpqyuU2yANcLx9kLev70jwX6zt5wb_rBBverCMT9gdVcv9aQ7smqEgVyi94oJYmbgiKToqjrUn2M-Q-FnAZCmqxjL01eRaAD9hpIkUA
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/1bc8975e-256f-4afd-860d-bf0060be10cf?v=kvUEDPX-2Q" group-title="24/7",Scooby Doo 24/7
+https://nuvia.jns.lol/stremio/play/1bc8975e-256f-4afd-860d-bf0060be10cf/index.m3u8?ticket=MrxKaDuhASG6dOvMmnH_1Be7MeD4jJL7ZvkITFjJmTgyuVVTLePV7z4OXjh2yTMqDXozg-cr_GO8FcgGVxXlBWDqGvn92DsknjYG615KsPykM1vKrMcIrgKyvWdFQqf7KR-AtUs_LnQpc-ZUNMDhAtEu1t6e6nQF1yDodcBvG36Ci8aXUJNbdbKv6SkrbNdA6Fsf-2ZAvaYDVdSp5ZxBivroMzI5tIVbX5C5x9Iq6ERuTvfc-u69qNgLYR9AK4BNOkdEyuddXqN2F4aonZbHMiCht5AmBxqWIo0mjRDk1UbFTb8QSO3GJLyaFwrT0rauk78iwaOYkUlZ0qp6KM1Z2APscjtnUmZujECuepeNIBg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/5477cc4b-6eca-4c8d-bb9c-74480c56fd80?v=_D-XH4PFjQ" group-title="24/7",Series Comedia 24/7
+https://nuvia.jns.lol/stremio/play/5477cc4b-6eca-4c8d-bb9c-74480c56fd80/index.m3u8?ticket=C1cV5z_tCfExnKDaIJajo__umwBYCzlGn3U0IVsnTJ-FJSk7o2iTDVHsRpWkn_zEjuSYyZFMtXp16YtKTj03N9l8zLEfQ1ES1G-PgozlhpvLIMwaikv--Dzw8SRotd_TnQ64OiM5UWoZfR-0rcKc9VFr6yM0XS91rMqitl0CsgyGaBUHxUlVm3LLW34B3fW_MnRSXVcdl2CNQdTV2J3-adFyjQ1CJPQ8BejHbIhnX3BG4IfqF-erN27dsmFTl4XdZ76Fj4h8ihv60jD1pvi8pHDmIkAQ_SZ_HbEsiZpHTNc44yOPvwqaoZkc8unqWQ0GOCWaFPICbQNWUHJo_A4GZzv16JoGKAJI7kuv-XepJZBa3CzU
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/762fb058-4d48-4e6d-a14b-885b6b209a1f?v=5Npa5J8ReV" group-title="24/7",Smallville 24/7
+https://nuvia.jns.lol/stremio/play/762fb058-4d48-4e6d-a14b-885b6b209a1f/index.m3u8?ticket=2z3W4zgBJeVIN8BKALwJu3U7xwlU2cW72NxVOy_SWESrciilMQE5Orvf2TCQG3WwqRiOWFMzy8jEnCEyE5lVi79UhCu-d-imSYBFwKMx5TimDVYdjj0Mchfs3sHbPkasLvrEy879OS3nki0yN_n3x4OHcHkkZe9SoN89gxRBGqVTj6d45EQXgcr6xTpTmFX0KWS0blic7kw_QbKYhr5llHqke5VDimFg7velK0WTbZ4VJHQFXnk8yAydi7FSll94eUDZUq9IkmmJz2q2OobF5DVg9DgHVG-Vp85jaTl8-soYkr_L0GdAOXR8iXz1jIcPTIG6-bWmkYKn3gDkeBNUE5_ugmUs4M8kwNRsei-7bKas
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/76f6de85-5cd6-4cb2-bccd-87dba3587611?v=HE-Xtgv1aJ" group-title="24/7",South Park 24/7
+https://nuvia.jns.lol/stremio/play/76f6de85-5cd6-4cb2-bccd-87dba3587611/index.m3u8?ticket=WbqJJBr6rLNBefepTSnAbyJnsHMVGqF2d1c4s4xVlIpN9VbNes9ifrFqvP9VBPh3zLl7KWfZKAi_BmZNBvHAl9hIs3-kKaXHyxuEobXXreMG45NQkvx5NXRSPpGXjpxyO6jLZdGn8Mj1IJXU3CEjp3awl3dfWz8QA4iAwOt-6aKD2g3T0zWRwUkiOaKmJG2diNycJJwcjQOMCmm__JLom12sbqxSHNEVb8IrwrES60T2QOu0vxQJVi0PU5blzzolwAiIqzVAIy0D8UjwXmIdfBTANDJB_MaeiHVQbOel5Jq0Gor7VsjxaMBZAIr64mRztzPb6mwxG1Bao9ITGPU2iCruNMIcgvrFZz6mUi1G75A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/8b79f5c2-4da8-4b2a-8a7a-1eeb03879e11?v=3rgShf_KDm" group-title="Animación",South Park: Colección Cartman
+https://nuvia.jns.lol/stremio/play/8b79f5c2-4da8-4b2a-8a7a-1eeb03879e11/index.m3u8?ticket=L2nzjznhT6OBlQuNmAr2oqJ4fMLjpe3rxBcyMFVZYLaFPVIZU0Dji-kVX3D0HG_KLTZRYe8tfpb7LoKyNNeC6RFnWvcLWVmdpImTBJl_xakyzKsAUV014WVLbgBU_rtEEhTZIfQIHysJPKRvRTccQc1-Oc6-j5x6LFxxfaBziLCoTIWx6eWNho0LgCsSu3s-JkITSHtb6MjCg0BikFVoQsvk0QNdXdBXBPkgsS6QpsaVNMsBWpmBVCkRaXU9biGt2vC6r3hX4d7HkyqLmMVQxv14BMV5FLc-GvfqOKHBPcK2tIfovPJ1HAX5ozpIDJ21UyBC7iPU2n_Uj4bubdbffsrI0xcT1BbRhU5FNg_q0fZ5QpY-qM0L_hiajJgKr07wdkcjYePEN-xp38zIvSpO2s3btK8-oWb-f_vnc3NuqaV14A
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/6123a1df-b4c1-4f81-bb09-0993bb8fbe5c?v=bLby7lbi4P" group-title="Animación",South Park: Colección Kenny
+https://nuvia.jns.lol/stremio/play/6123a1df-b4c1-4f81-bb09-0993bb8fbe5c/index.m3u8?ticket=PO0xWo28SGN1bjwLW8Wk3PTan7nuz1TQMGFBYhKh_kTfUBZxvnF2jHfE_pfCgqjv7dMP4W4E5E6ERy9rwfwxbNqSKtadKtAenEZpbRMhED61gp40DtW-5nK71cZFicy0e2_VABAT0oGUWVGxpPu-NDkNRna3rnDoep-O87YPhxu78C57BcHurazdXHy4r4P12z2rGQjzKhf-BQkQMeldIlI5nFLs2d4I9Q0JBNTXShrWNGGDM_1vMTyfmAGdKK3GGprRp-8JKSSWFY7wzutL5vOerGQ2cwctAiDJ-FmiMPwW-Gi-16Ps7c1rNgBE0PuBxjiIPpI7yZYknXvLejYeR8WrV26XGI_UMS_RmTqeY0WH8H0quIYxZfqsatpohZaS4--EodafvQ4rVk1jN7RR5BOe02wQJ3Zo3YW6qSeq5b4
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/161ac94e-2209-4735-89bb-8f55f1903dfd?v=Iam3oLh8Ov" group-title="Animación",South Park: Colección Kyle
+https://nuvia.jns.lol/stremio/play/161ac94e-2209-4735-89bb-8f55f1903dfd/index.m3u8?ticket=sLFgSMgfXdRgT-YEhFgxaCQyQDw4e8oB8xfZGGixndS0y6PomYXuHj3STxCXHu7Cp6St2fE-GcIRlRp2FkJBrSQQoh51LXrP6jKZ7aiDkCu-yneQagHr7Iu93yXPY1GgL_Ff8OofD7btjtW_UL8Aznh0TdgGe4YngV97_dseGWqElitHxLf2el5fuKK7ePFlZJDSiPcdeAc3dqR08TKVllIF88N4AJI4BbW9SrAIVPJkDdo5g95pMiCXrql_l0fYx1ISUGLiTPsxbFOEll5fm1LprBIHEvQ3exQQuBBo_QmAtWhD4QkW9jsUtS5IWumVpXbmlyPzGve4Nq1ffQGPVQxmGzo0zF4u0s_eqJCct9nUMzEOotE85LKi9ZzVs2UbPBR5t1gMmOJrv6fdwu6p6BbfMkvZe20W2nz09dNjOw
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/acee7c72-b319-496c-b117-fb8ed0d73973?v=XqNZdkCygV" group-title="Animación",South Park: Colección Stan
+https://nuvia.jns.lol/stremio/play/acee7c72-b319-496c-b117-fb8ed0d73973/index.m3u8?ticket=YpaeaX1P8IySuyhjhbrLx6gcuHKmxEU_AHqTelpGAJqqrqWt8xdOWt9YsaBflZEV3XfPa8SoM7dswPy-bzPO4nmhbo1MTFO0tJGbRJScNn0v84oNvmiTwMXQEg65fxVRIoTw6CsNEGg6kH13_rSU49SdyKSXonhZpvXLGAKYWlgCShOPeBd_wuRkgWJIlFbH-w9PvmTe9U63GABFJpeMYcBMZv7XC82nuTpnJ8fM5ViM9aL5yMZsXni9j_RXY6418OsMqGUs7mzQbeac6OgwdeAKQeKLI9f4sUiaMjmIZM1qvgqcugJyT4aXaHhxMc822dMbS0-ZCA92MUxEguACrUcZMqLpFs0BDHAmGUiIaF5ntUis-PZHSm_cy8iOoWVsw61e_WQA3RoE1eusNQLQZULRLdGEVzmP1XyDXWGD5Q
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/dd148a14-e293-4c70-8b27-017cfa5071c3?v=ftCcoXdgRM" group-title="24/7",Super Campeones 24/7
+https://nuvia.jns.lol/stremio/play/dd148a14-e293-4c70-8b27-017cfa5071c3/index.m3u8?ticket=aMf5b611HGVi-4HD2r6qy6GTk0C0yJUhZZuMwPqvthSP_y4JAcv9aw0sffk3bDsyqWRbUbnInC_Cxf1D60KAEqL2PWinI9Nmbo2z9EA8I4XcwP1jJ_6Mojq1ZwOGrh6m58rNkGuLa4X1bGs-wMDgXtxKs5Wd3RbLkjsTSnocFDONXD4W5MyCWiHtnl2DwYtVC-q7nySdf74C55q2F5yYRb1eWoIJg3UzU570xnCXcUmoYIF5DP42vb8CUsRy23iUITsb9fP-8J54ayyajrcpvCKzHG5GZ8qfQ2dshQOX2uI8QAsNBgcKxjws2ESDQJUh7-Rak91SavBuiuxBPtQazpyTtXwZarEZMGqY9HXu4UEEUxhI_g
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/3a56fae3-948e-4705-bc60-c4616121a4e7?v=afNjycbbjx" group-title="24/7",The Big Bang Theory 24/7
+https://nuvia.jns.lol/stremio/play/3a56fae3-948e-4705-bc60-c4616121a4e7/index.m3u8?ticket=TVqlJAW7GZcrl5N28BQTdER_K0WSCxR43lFLgUvL2KZg3CcARGIhAdFSHZONvoJOTHO7CXV39Q-fPzocXcny3LTe2t5AOask-IMYHCvFk52-bcmivImjeMIvOh6WP2bONQ30ubDk0V2iMo0ak7Jb300WmOz3smT5kaDvr3tlYMPwwMYSHzvE6WfaKh5D4r3ha5YJPjYkuhue8PqEOeiETeCA9DAbEYl7JBSJFVleUKJA3BzCxuaDuw929b3iiL-XlB9f6Qjhu0905DX0yKzpyzUJf97vWAjIwEEuidtpUlDh7Jw-hfIPPNzt5TTeEjEgZ-dIppJOcLHC6RnBV4aRAAISU1Bjtkex6SVupcrWc1j6yzV8svea
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/4b18aa4a-8550-451a-af8c-92b2d8ecc79c?v=JBOYBdQRP_" group-title="Animación",Tokusato
+https://nuvia.jns.lol/stremio/play/4b18aa4a-8550-451a-af8c-92b2d8ecc79c/index.m3u8?ticket=KVRl5qS24kcOYCwcq8e87_MbxHB-LahDcD-sYZZCYZ0MKt8Ab1YhdAbhDbUezJ2t5UXw5UUPHSoLtGhRlywt3ZqFzpYzxNU36bMN_eZr1sqTgZkz1ymCFrQ3CMKV_0TTbCd9cQ2iibI735klHgQ8iiWaLzG4hKGadNJ-1JPImVpa2pmpaHXi1136Yia210LBYaZKbDVo-8CPmXHdImNjdqd9NFyswingzQQ3dOf6X749301wnKUqFyOHDzG1m9PuJ42yVh1QifDnqgWkPkugcSSUyJxCmZIuOkZHrO4F3pfhcdOUpmrpQxHXqie_SBT7wB_e3UFOogZDyvHhS-TUara9D98v7rjVZmEI2UmPxKg6o4K0ZvhJ0ArXG2RYgefQ6qf9RyRZ8-TD3xLKB15Tclk
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/df3822e0-0ee1-40a6-916f-8e5b7a5b0a41?v=FsyKAQQdsl" group-title="24/7",Tom y Jerry 24/7
+https://nuvia.jns.lol/stremio/play/df3822e0-0ee1-40a6-916f-8e5b7a5b0a41/index.m3u8?ticket=tmtQ0RXh58U6X5JbYWC4gPBu-FmynmJ-lnAyxt3v-RMyrJYemKPbhhmvw8ct8P19RNwBWc_WH4GaAEfLcULsRKuYIVrpzZxtQnj_pnDtBkNo44D_6vXSxJsAh1nKrwi3a6wXuJkh-0eJrCRTk7uO3HSRTcj472Bey8RWoMcy-bycv1fguYtA0b7kGAPn4rhHHP4Q6X7c_XuRq7U-wh_SGmA9e18LTyMuvO5csOVFdieojrc2ZF5hyNE3ZzGXB18tdhLh9i4LaYGIPUPoDhGmrwfG99TjWnInnoWw6zZx0jv3xMzwsf7iDdYx6z-3mhhJYBXfFDLgm-CbiNj_m9sD75Y-g1birj3ULu3fFptC-JI
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/e49108b7-7960-4a26-bf1e-04a824c21c69?v=epp5yURxCT" group-title="Animación",Tooncast
+https://nuvia.jns.lol/stremio/play/e49108b7-7960-4a26-bf1e-04a824c21c69/index.m3u8?ticket=V5uB0Qlr23GLhZf9iVkfV8kRqAzzn4d1q9o52AHQfZgq5gZz-PUqfWkSzL0XEo4hEEvZC02Jd8f0GX0zWvrzE3S39UlHRHsVepCct0BSVXHA3oT-G4sEdNmtXhC08v1YYGbiAgBfeb2RJF44eWcFBIkgWOrH3LUCi-7fM_fovAnEgrUHXojgqeH-01O6VQfJLkYDJ86m-vDil5AMyxRGwiH-XlXao4GpjZCCsX87KzwKif0oo1bmqa-mT2JT_pPabZBwxe_x2PHfMP39jNQtMkScwEP3-H-wxI4j1pJQG6j_SGirJKJ7tqV6_xf6PNa9idbljcnof74ws8wnPwaoN_9MnGyqSdahRkD84bggdtoGu70mXAcCUg0gVZAdfpedFGL0DwOe7X3vC4ujfL7jT_o
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/d9c8e067-eb0b-40b7-b295-1f85237eb622?v=79-gk6LgMs" group-title="24/7",TrollHunters 24/7
+https://nuvia.jns.lol/stremio/play/d9c8e067-eb0b-40b7-b295-1f85237eb622/index.m3u8?ticket=jpXBY5Ida8zH0Xf_FGwXMlXGbdKkKg1U0jSFqVrvJi6znBM0DuF560cWdR3bUX_3CZFWknYu8KOUwdjjEB0_qTE01MRyXMWCdtEUaWAHq_iJGaW_EUCGqN5IuIhsci5s-yR_KxVeSahWpnkUKc6BFPihwRJXYBUsueqh3p9z07QqkLldtrQrVNVE8O5Wj2DP_GIA_RVZ7oVnGve5ow9tCZa_toZ7UHzdgm3BMflpQhCmm7iqF3eunVitGMm7C6E_WcSq7ABm0QCNK64NJHx8Lpwkq9sfwzgcALeBfJCvJVFxKYh7z4PBL1n3Wz-vy4UZongfHNp3ckOeRK-fAKP_h2pfWyIRnr-V2PI7xnQfdJEtkMM
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/8b26dbdf-42c2-44c6-8f19-21b2c76b5c69?v=fWu7OVXTTW" group-title="24/7",Yogui 24/7
+https://nuvia.jns.lol/stremio/play/8b26dbdf-42c2-44c6-8f19-21b2c76b5c69/index.m3u8?ticket=qZLxZPkTqypCPsohgL9FMHxHH5KYto3vHW8kHN9wMKQ0BY3aOCXiVWl3Tc7_WdhYHRrWVSX9bpbXRBxWCOe3e5xPqSRiduGwBnpaN7spJCiVd9auvaxoMtR_2i3THglbyP5nWLw8tiz0I51bADfFL_c_wD_YQxSv7u4yZcfbCxVtffDjkMm2b-Ln8HXEy-ddUGf6DGYBp8xkABHPaNN6sNyju8_ntKzL_IribbYuUX_zcbAXicoC0VfCt8x4E77u81-C7mUYZ7HUqwMlYr82guznp5nMNLhSa8-sYjQD_PrRRLMZm4Y3onKtI4FpAhxw146gWjR04tZxYbGpNmNOuqxiqgEdekVfaK_QPg
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/3be657a0-1d15-4aa5-8166-1b42dbe9f49c?v=3hgpqXCw1N" group-title="Animación",Yu-Gi-Oh
+https://nuvia.jns.lol/stremio/play/3be657a0-1d15-4aa5-8166-1b42dbe9f49c/index.m3u8?ticket=YdDDxOo9VAMrK96kQBMma24IcRj3MlIJE6ThGUoU1wwfY1lQntX1UwwGdR5elnIcmaMXvaeKgR1ffhRZxhloZ8VazgzTARYnleuqjP3XG95lhreX-eCKcnkLw6Llq-KpFAiATZ4vBNjTDCelLNgItNTbe_UoR1qmhT7i9YauZxsfWJOT1lzKZmutvNcKKG8yIf68Nl-PmmVQP9h7nwSiqmLlHAUf4yyjOxv0UIRjXv8jorbyDJt0dWXp_PFNNbsWmPt0QAtgf-sUwK37xqfia_gvnhAR1O_Q6WEWlkFbAKDgOwBa3fzA7OYbUQaog2EXkmEdSEyhrQ_SDlVgDmvKFh3xTqMYyg8DE2uPISWzDaDmgRswwmKQurZRyq0LL_X4RvP5G7eCbmIfcAoUlZmE
+#EXTINF:-1 tvg-logo="https://nuvia.jns.lol/api/logos/036ac14d-45a4-4755-b6ec-4576883b1e14?v=ZYQZVQuXg5" group-title="24/7",Yu-Gi-Oh! 24/7
+https://nuvia.jns.lol/stremio/play/036ac14d-45a4-4755-b6ec-4576883b1e14/index.m3u8?ticket=9iRnkeOOHBmelxnfKQiVwmToA0fbzE6ryTzuwAlrXudnwYndsR5lNZcubgqrab_DH3WtSl85zffWSQURx0JHJGKVLRFFmxOgQvBIfl0GaF40gcb2t8Cf4UWQFMsNXYONdx6SFQ8Fu1MgfKnZonwSqSgjikVpF_gDngGTYYa5Fn1sJCNS2p7GQufF7eGujxTq_ulDrZek8fELtvfUOVUUX2BUv1FTBfQawaogbiqXRO1F3aNqGR9705YpvyedFvGyKzVAgEnpOJWHAoN4hSa6F3pyR7JjUNKMBh-zLRgWZApcQuzpokmk3CntPpfhIAuNRnCjBPU7Cj0cKBDL2sY8BWzLDCtoJRo3aRvKv5o
